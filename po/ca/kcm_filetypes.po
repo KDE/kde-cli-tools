@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kde-cli-tools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-11-12 09:39+0100\n"
+"PO-Revision-Date: 2026-11-28 10:42+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -248,42 +248,32 @@ msgid "None"
 msgstr "Cap"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "Aplica a..."
+msgstr "Aplica a…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Editor de tipus de fitxers"
+msgstr "Detalls de tipus de fitxer"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "&Reverteix"
+msgstr "Reverteix"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Elimina"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -292,22 +282,16 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Cliqueu aquí per a revertir aquest tipus de fitxer a la seva definició "
-"inicial global del sistema, el qual desfarà tots els canvis efectuats en el "
-"tipus de fitxer. Cal tenir present que els tipus de fitxers globals del "
-"sistema no es poden suprimir. Malgrat això podeu buidar la seva llista de "
-"patrons, per a minimitzar les possibilitats que siguin utilitzats (però la "
-"determinació del tipus de fitxer a partir del contingut del fitxer encara "
-"els pot acabar utilitzant)."
+"Reverteix aquest tipus de fitxer a la seva definició inicial global del "
+"sistema, el qual desfarà tots els canvis efectuats en el tipus de fitxer. "
+"Cal tenir present que els tipus de fitxers globals del sistema no es poden "
+"suprimir. Malgrat això podeu buidar la seva llista de patrons, per a "
+"minimitzar les possibilitats que siguin utilitzats (però la determinació del "
+"tipus de fitxer a partir del contingut del fitxer encara els pot acabar "
+"utilitzant)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -316,50 +300,45 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Cliqueu aquí per a suprimir completament aquesta definició de tipus de "
-"fitxer. Això només és possible per als tipus de fitxer definits per "
-"l'usuari. Els tipus de fitxers globals del sistema no es poden suprimir. "
-"Malgrat això podeu buidar la seva llista de patrons, per a minimitzar les "
-"possibilitats que siguin utilitzats (però la determinació del tipus de "
-"fitxer a partir del contingut del fitxer encara els pot acabar utilitzant)."
+"Suprimeix completament aquesta definició de tipus de fitxer. Això només és "
+"possible per als tipus de fitxer definits per l'usuari. Els tipus de fitxers "
+"globals del sistema no es poden suprimir. Malgrat això podeu buidar la seva "
+"llista de patrons, per a minimitzar les possibilitats que siguin utilitzats "
+"(però la determinació del tipus de fitxer a partir del contingut del fitxer "
+"encara els pot acabar utilitzant)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Selecciona un tipus de fitxer per nom o per extensió"
+msgstr "Selecciona un tipus de fitxer per a editar-lo"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Descripció:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Afegeix una aplicació nova per a aquest tipus de fitxer."
+msgstr "Canvia la icona d'aquest tipus de fitxer"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "El tipus de fitxer «%1»"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Editor de tipus de fitxers"
+msgstr "Descripció del tipus de fitxer"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "Patrons de noms de fitxers"
@@ -368,50 +347,46 @@ msgstr "Patrons de noms de fitxers"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Sense patrons"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Elimina el patró de fitxer seleccionat."
+msgstr "Elimina aquest patró de nom de fitxer"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Afegeix…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Afegeix un patró nou per al tipus de fitxer seleccionat."
+msgstr "Afegeix un patró nou per al tipus de fitxer seleccionat"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Afegeix un patró"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Afegeix un patró nou per al tipus de fitxer seleccionat."
+msgstr "Afegeix aquest patró al tipus de fitxer seleccionat"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "Ordre de preferència de l'aplicació"
@@ -420,91 +395,76 @@ msgstr "Ordre de preferència de l'aplicació"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Reordena"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Assigna una prioritat més alta a l'aplicació seleccionada,\n"
-"pujant-la a la llista. Fixeu-vos que només afecta l'aplicació\n"
-"seleccionada si el tipus de fitxer està associat amb més d'una\n"
-"aplicació."
+"Arrossegueu per a canviar la prioritat d'aquesta aplicació. Les aplicacions "
+"de més amunt tenen prioritat. Nota: Això només afecta l'aplicació si el "
+"tipus de fitxer està associat amb més d'una aplicació."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Edita…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Edita aquesta aplicació"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Elimina l'aplicació seleccionada de la llista."
+msgstr "Elimina aquesta aplicació de la llista d'ordre de preferències"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Afegeix una aplicació…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Afegeix una aplicació nova per a aquest tipus de fitxer."
+msgstr "Afegeix una aplicació nova per a aquest tipus de fitxer"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "Aplica a..."
+msgstr "Aplica a…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "Aplica l'ordre actual de preferències a altres tipus de fitxers."
+msgstr "Aplica l'ordre actual de preferències a altres tipus de fitxers"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Feu clic aquí per a afegir un tipus de fitxer nou."
+msgstr "Afegeix un tipus de fitxer nou"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -520,57 +480,47 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "No hi ha cap tipus de fitxer coincident"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
-msgstr "Crea un tipus de fitxer nou"
+msgstr "Creació de tipus de fitxer nou"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Tipus de fitxer %1"
+msgstr "Tipus de fitxer:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Teclegeu el nom del tipus de fitxer. Per exemple, si seleccioneu la "
-"categoria «image» i aquí introduïu «custom», es crearà el tipus de fitxer "
-"«image/custom»."
+"Seleccioneu o escriviu la categoria i el nom del tipus de fitxer nou. Per "
+"exemple, «image» i «custom» crearan el tipus de fitxer «image/custom»."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Grup:"
+msgstr "Grup"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Nom del tipus:"
+msgstr "Nom del tipus"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Nom del tipus:"
+msgstr "Nom del tipus"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "Cerca pel tipus de fitxer o pel patró del nom de fitxer..."

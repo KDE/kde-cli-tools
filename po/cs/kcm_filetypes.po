@@ -3,31 +3,32 @@
 # Vít Pelčák <vit@pelcak.org>, 2010, 2014, 2015, 2019, 2023.
 # Lukáš Tinkl <ltinkl@redhat.com>, 2010.
 # Tomáš Chvátal <tomas.chvatal@gmail.com>, 2013.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2023-06-05 11:08+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-11-28 11:46+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Miroslav Flídr,Jakub Friedl"
+msgstr "Miroslav Flídr,Jakub Friedl,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "flidr@kky.zcu.cz,jfriedl@suse.cz"
+msgstr "flidr@kky.zcu.cz,jfriedl@suse.cz,libor.filipek@gmail.com"
 
 #: filetypedetails.cpp:50
 #, kde-format
@@ -243,42 +244,32 @@ msgid "None"
 msgstr "Žádná"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "Použít na..."
+msgstr "Použít na…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Editor typu souboru"
+msgstr "Podrobnosti o typech souborů"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "V&rátit"
+msgstr "Vrátit zpět"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Odstranit"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -287,20 +278,14 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Kliknutím zde navrátíte tomuto typu souboru jeho původní systémovou "
-"definici, čímž zrušíte provedené změny tohoto typu souboru. Pamatujte, že "
-"definice typu souboru určené systémem nelze smazat. Nicméně můžete vymazat "
-"jejich seznam vzorů, čímž zmenšíte pravděpodobnost jejich použití (ale "
-"určování typu souboru podle jeho obsahu je nakonec může použít)."
+"Obnovit původní systémovou definici tohoto typu souboru, čímž se zruší "
+"veškeré změny provedené u tohoto typu souboru. Upozorňujeme, že systémové "
+"typy souborů nelze smazat. Můžete však vyprázdnit jejich seznam vzorů, "
+"abyste minimalizovali pravděpodobnost jejich použití (určení typu souboru na "
+"základě obsahu souboru je však může i nadále využívat)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -309,49 +294,44 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Kliknutím zde kompletně smažete definici typu souboru. Toto je možné pouze u "
-"typů souborů definovaných uživatelem. Typy souborů definované systémem "
-"nemohou být smazány. Nicméně můžete vymazat jejich seznam vzorů, čímž "
-"zmenšíte pravděpodobnost jejich použití (ale určování typu souboru podle "
-"jeho obsahu je nakonec může použít)."
+"Smazat tuto definici typu souboru úplně. To je možné pouze u typů souborů "
+"definovaných uživatelem. Systémové typy souborů nelze smazat. Můžete však "
+"vyprázdnit jejich seznam vzorů, abyste minimalizovali pravděpodobnost jejich "
+"použití (určení typu souboru na základě obsahu souboru je však může i nadále "
+"využívat)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Zvolte typ souboru podle názvu nebo přípony"
+msgstr "Vyberte typ souboru, který chcete upravit"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Popis:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Přidat novou aplikaci pro tento typ souborů."
+msgstr "Změnit ikonu tohoto typu souboru"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "Typ souboru '%1'"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Editor typu souboru"
+msgstr "Popis typu souboru"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "Vzory souborů"
@@ -360,50 +340,46 @@ msgstr "Vzory souborů"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Žádné vzory"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Odstranit vybraný vzor souborů."
+msgstr "Odstranit tento vzor názvu souboru"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Přidat…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Přidat nový vzor pro vybraný typ souborů."
+msgstr "Přidat nový vzor pro vybraný typ souboru"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Přidat vzor"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Přidat nový vzor pro vybraný typ souborů."
+msgstr "Přidat tento vzor k vybranému typu souboru"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "Přednostní pořadí aplikací"
@@ -412,91 +388,76 @@ msgstr "Přednostní pořadí aplikací"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Přeskupit"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Přiřazuje vyšší prioritu vybrané aplikace jejím posunutím\n"
-"v seznamu výše. Poznámka: Toto ovlivní vybranou aplikaci\n"
-"pouze v případě, že je typ souboru asociován s více než\n"
-"jednou aplikací."
+"Přetažením můžete změnit prioritu této aplikace. Aplikace umístěné výše mají "
+"přednost. Poznámka: Toto nastavení se na danou aplikaci vztahuje pouze v "
+"případě, že je daný typ souboru přiřazen k více než jedné aplikaci."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Upravit…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Upravit tuto aplikaci"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Odstranit vybranou aplikaci ze seznamu."
+msgstr "Odstranit tuto aplikaci z pořadí předvoleb"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Přidat aplikaci…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Přidat novou aplikaci pro tento typ souborů."
+msgstr "Přidat novou aplikaci pro tento typ souborů"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "Použít na..."
+msgstr "Použít na…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "Použít aktuální pořadí předvoleb pro ostatní typy souborů."
+msgstr "Použít aktuální pořadí předvoleb pro ostatní typy souborů"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Zde klikněte pro přidání nového typu souborů."
+msgstr "Přidat nový typ souboru"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -511,56 +472,47 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "Žádné odpovídající typy souborů"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "Vytvořit nový souborový typ"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Typ souboru %1"
+msgstr "Typ souboru:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Zadejte název typu souboru. Například pokud jste vybrali 'image' jako "
-"kategorii a zde zadáte 'custom', bude vytvořen typ souboru 'image/custom'."
+"Vyberte nebo zadejte kategorii a název nového typu souboru. Například "
+"zadáním 'image' a 'custom' se vytvoří typ souboru 'image/custom'."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Skupina:"
+msgstr "Skupina"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Jméno typu:"
+msgstr "Jméno typu"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Jméno typu:"
+msgstr "Jméno typu"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "Hledat typ nebo vzor názvu souboru..."

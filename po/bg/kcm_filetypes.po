@@ -2,26 +2,26 @@
 # Bulgarian translation of KDE.
 # This file is licensed under the GPL.
 #
-# $Id: kcm_filetypes.po 1754773 2026-11-28 01:54:08Z scripty $
+# $Id: kcm_filetypes.po 1754858 2026-11-29 01:52:23Z scripty $
 #
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2007, 2008.
 # Yasen Pramatarov <yasen@lidneas.com>, 2009, 2011.
 # Dimitar Popov <insane@fmi.uni-sofia.bg>, 2011.
-# SPDX-FileCopyrightText: 2022, 2023, 2024 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2024-11-10 14:27+0100\n"
+"PO-Revision-Date: 2026-11-28 11:40+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.11.70\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -244,42 +244,32 @@ msgid "None"
 msgstr "Без"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "Прилагане за ..."
+msgstr "Прилагане за…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Редактор на файлов вид"
+msgstr "Подробности за файлов вид"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "&Връщане"
+msgstr "Връщане"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr "Изтриване"
+msgstr "Премахване"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -288,21 +278,14 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Щракнете тук, за да върнете вида файл към системната му дефиниция, като това "
-"ще премахне всички промени, направени в него. Обърнете внимание, че "
-"системните видове файлове не могат да бъдат изтрити. Можете обаче да "
-"премахнете всички образци от списъка, за да намалите вероятността да бъдат "
-"използвани (въпреки че определянето на вида файл по съдържанието може все "
-"пак да ги използва)."
+"Връщане на този вид файл към първоначалната му системна дефиниция, което "
+"отменя всички направени промени. Обърнете внимание, че системните видове "
+"файлове не могат да бъдат изтрити. Можете обаче да изпразните списъка с "
+"техните образци, за да намалите вероятността да бъдат използвани (въпреки че "
+"определянето на вида файл по съдържанието все пак може да ги използва)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -311,286 +294,222 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Щракнете тук, за да изтриете напълно дефиницията на този вид файл. Това е "
-"възможно само за определени от потребителя видове. Системните видове файл не "
-"могат да бъдат изтрити. Можете обаче да премахнете всички образци от "
-"списъка, за да намалите вероятността да бъдат използвани (въпреки че "
-"определянето на вида файл по съдържанието му може все пак да ги използва)."
+"Пълно изтриване на дефиницията за този вид файл. Това е възможно само за "
+"видове файлове, дефинирани от потребителя. Системните видове файлове не "
+"могат да бъдат изтрити. Възможно е обаче изпразване на списъка с образци, за "
+"да се намали вероятността те да бъдат използвани (въпреки че определянето на "
+"вида файл по съдържанието му все пак може да ги използва)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Изберете вид файл по име или разширение"
+msgstr "Избор на вид файл за редактиране"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Описание:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Добавяне на нова програма за отваряне на избрания вид файл."
+msgstr "Промяна на иконата за този вид файл"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "Тип файл '%1'"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Редактор на файлов вид"
+msgstr "Описание на файлов вид"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
-msgstr "Шаблони на файловото име"
+msgstr "Шаблони за имена на файлове"
 
 #: ui/FileTypeDetails.qml:112
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Няма шаблони"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Изтриване на избраното разширение."
+msgstr "Премахване на този шаблон за име на файл"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Добавяне…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Добавяне на ново разширение за избрания вид файл."
+msgstr "Добавяне на нов шаблон за избрания вид файл"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Добавяне на шаблон"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Добавяне на ново разширение за избрания вид файл."
+msgstr "Добавяне на този шаблон към избрания вид файл"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
-msgstr "Предпочитан ред за програмите"
+msgstr "Предпочитан ред на приложенията"
 
 #: ui/FileTypeDetails.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Пренареждане"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Задава по-висок приоритет на избраната\n"
-"услуга и я премества нагоре. Бележка: Това\n"
-"се отразява на избраното приложение, само\n"
-"ако за вида файл има повече от едно приложение."
+"Плъзгане за промяна на приоритета на това приложение. Приложенията, "
+"разположени по-горе, имат предимство. Бележка: Това се отразява на "
+"приложението само ако видът файл е свързан с повече от едно приложение."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Редактиране…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Редактиране на това приложение"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Изтриване на избраната програма от списъка."
+msgstr "Премахване на това приложение от реда на предпочитане"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Добавяне на приложение…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Добавяне на нова програма за отваряне на избрания вид файл."
+msgstr "Добавяне на ново приложение за този вид файл"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "Прилагане за ..."
+msgstr "Прилагане за…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr ""
-"Прилагане на текущите предпочитания за подреждане и за други типове файлове."
+msgstr "Прилагане на текущия ред на предпочитане към други типове файлове"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Добавяне на нов вид файл."
+msgstr "Добавяне на нов вид файл"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
 "pattern will appear in the list. Alternatively, enter a part of a file type "
 "name as it appears in the list."
 msgstr ""
-"Въведете част от разширението на файл. Само видовете файлове, съвпадащи с "
-"въведеното разширение, ще бъдат показани в списъка."
+"Въвеждане на част от шаблон за име на файл, за да се покажат в списъка само "
+"видовете файлове, съвпадащи с шаблона. Алтернативно, въвеждане на част от "
+"името на вида файл, както се появява в списъка."
 
 #: ui/main.qml:185
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "Няма съвпадащи типове файлове"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "Създаване на нов вид файл"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Вид файл: %1"
+msgstr "Вид файл:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Напишете името на вида файл. Например, ако изберете категория \"изображение"
-"\" и напишете \"потребителско\" ще бъде създаден вид файл \"изображение/"
-"потребителско\"."
+"Избор или въвеждане на категорията и името на новия вид файл. Например, "
+"„image“ и „custom“ ще създадат вид файл „image/custom“."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Група:"
+msgstr "Група"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Име на вида:"
+msgstr "Въведете име"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Име на вида:"
-
-#~ msgid "Search for file type or filename pattern..."
-#~ msgstr "Търсене на вид файл или шаблон на име на файл..."
-
-#~ msgid "Known Types"
-#~ msgstr "Познати видове"
-
-#~ msgid ""
-#~ "Here you can see a hierarchical list of the file types which are known on "
-#~ "your system. Click on the '+' sign to expand a category, or the '-' sign "
-#~ "to collapse it. Select a file type (e.g. text/html for HTML files) to "
-#~ "view/edit the information for that file type using the controls on the "
-#~ "right."
-#~ msgstr ""
-#~ "Списък на регистрираните видове файлове в системата. Щракнете върху \"+"
-#~ "\", ако искате да разширите категорията. За свиване използвайте \"-\". "
-#~ "Изберете вид на файл (например, \"text/html\" за HTML файлове), за да "
-#~ "видите и/или редактирате данните за вида."
-
-#~ msgid "&Remove"
-#~ msgstr "П&ремахване"
-
-#~ msgid "Revert this file type to its initial system-wide definition"
-#~ msgstr "Връщане вида на файла към първоначално зададеното му в системата"
-
-#~ msgid "Delete this file type definition completely"
-#~ msgstr "Изтриване напълно на тази дефиниция на вид файл"
-
-#~ msgid "Select the category under which the new file type should be added."
-#~ msgstr "Избор на категория, в която новият вид файл да бъде добавен."
+msgstr "Име на вида"
