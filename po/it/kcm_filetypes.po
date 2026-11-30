@@ -4,13 +4,13 @@
 # Dario Panico <Dareus_Persarumrex@fastwebnet.it>, 2008.
 # Luciano Montanaro <mikelima@cirulla.net>, 2008.
 # Federico Zenith <federico.zenith@member.fsf.org>, 2009, 2010, 2014.
-# Paolo Zamponi <feus73@gmail.com>, 2019, 2023.
+# SPDX-FileCopyrightText: 2019, 2023, 2026 Paolo Zamponi <feus73@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:47+0000\n"
-"PO-Revision-Date: 2023-05-19 17:25+0200\n"
+"PO-Revision-Date: 2026-11-28 09:56+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -176,7 +176,8 @@ msgstr "&Ripristina"
 #: filetypesview.cpp:362
 #, kde-format
 msgid "Revert this file type to its initial system-wide definition"
-msgstr "Riporta questo tipo di file alla sua definizione di sistema iniziale"
+msgstr ""
+"Ripristina questo tipo di file alla sua definizione di sistema iniziale"
 
 #: filetypesview.cpp:364
 #, kde-format
@@ -187,13 +188,12 @@ msgid ""
 "minimize the chances of them being used (but the file type determination "
 "from file contents can still end up using them)."
 msgstr ""
-"Fai clic qui per riportare questo tipo di file alla sua definizione di "
-"sistema iniziale, il ché annullerà le modifiche fatte al tipo di file. Nota "
-"che i tipi di file validi per tutto il sistema non possono essere eliminati. "
-"Per ridurre al minimo le possibilità che venga usato questo tipo di file "
-"puoi comunque svuotare la loro lista degli schemi di nome (ma il tipo di "
-"file può sempre venir usato tramite la determinazione del tipo di file in "
-"base al contenuto)."
+"Fai clic qui per ripristinare questo tipo di file alla sua definizione di "
+"sistema iniziale: ciò annulla le modifiche fatte. Nota che i tipi di file "
+"validi per tutto il sistema non possono essere eliminati. Per ridurre al "
+"minimo le possibilità che venga usato questo tipo di file puoi comunque "
+"svuotare la loro lista degli schemi di nome (ma il tipo di file può sempre "
+"venir usato tramite la determinazione del tipo di file in base al contenuto)."
 
 #: filetypesview.cpp:369
 #, kde-format
