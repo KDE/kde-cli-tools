@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kde-cli-tools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2023-05-17 04:38+0200\n"
+"PO-Revision-Date: 2026-11-29 08:01+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -241,42 +241,32 @@ msgid "None"
 msgstr "არაფერი"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "გადატარება..."
+msgstr "გადატარება რაზე…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "ფაილის ტიპის რედაქტორი"
+msgstr "ფაილის ტიპის დეტალები"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "&დაბრუნება"
+msgstr "დაბრუნება"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "წაშლა"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -285,21 +275,15 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"დააწკაპუნეთ აქ, რომ დააბრუნოთ ამ ფაილის ტიპი მისი საწყისი სისტემის მასშტაბით "
-"განმარტებაზე, რომელიც აუქმებს ფაილის ტიპში განხორციელებულ ნებისმიერ "
-"ცვლილებას. გაითვალისწინეთ, რომ ფაილის მასშტაბის წაშლა შეუძლებელია. თქვენ "
-"შეგიძლიათ ცარიელი მათი ნიმუში სია, რათა მინიმუმამდე მათი გამოყენების შანსი "
-"(მაგრამ ფაილის ტიპის განსაზღვრა ფაილის შინაარსიდან მაინც შეიძლება დასრულდეს "
-"მათი გამოყენებით)."
+"ამ ფაილის ტიპის დაბრუნება მისი საწყისი სისტემის მასშტაბით განმარტებაზე, "
+"რომელიც აუქმებს ფაილის ტიპში განხორციელებულ ნებისმიერ ცვლილებას. "
+"გაითვალისწინეთ, რომ ფაილის მასშტაბის წაშლა შეუძლებელია. თქვენ შეგიძლიათ "
+"ცარიელი მათი ნიმუში სია, რათა მინიმუმამდე მათი გამოყენების შანსი (მაგრამ "
+"ფაილის ტიპის განსაზღვრა ფაილის შინაარსიდან მაინც შეიძლება დასრულდეს მათი "
+"გამოყენებით)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -308,195 +292,170 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"დააჭირეთ აქ, რომ მთლიანად წაშალოთ ამ ფაილის ტიპის განმარტება. ეს "
-"შესაძლებელია მხოლოდ მომხმარებლის მიერ განსაზღვრული ფაილის ტიპებისთვის. "
-"სისტემის მასშტაბის ფაილის ტიპების წაშლა შეუძლებელია. თქვენ შეგიძლიათ ცარიელი "
-"მათი ნიმუში სია, რათა მინიმუმამდე მათი გამოყენების შანსი (მაგრამ ფაილის "
-"ტიპის განსაზღვრა ფაილის შინაარსიდან მაინც შეიძლება დასრულდეს მათი "
-"გამოყენებით)."
+"ამ ფაილის ტიპის განმარტების მთლიანად წაშლა. ეს შესაძლებელია, მხოლოდ, "
+"მომხმარებლის მიერ განსაზღვრული ფაილის ტიპებისთვის. სისტემის მასშტაბის ფაილის "
+"ტიპების წაშლა შეუძლებელია. თქვენ შეგიძლიათ ცარიელი მათი ნიმუში სია, რათა "
+"მინიმუმამდე მათი გამოყენების შანსი (მაგრამ ფაილის ტიპის განსაზღვრა ფაილის "
+"შინაარსიდან მაინც შეიძლება დასრულდეს მათი გამოყენებით)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "აირჩიეთ ფაილის ტიპი მისი სახელით ან გაფართოებით"
+msgstr "აირჩიეთ ფაილის ტიპი ჩასასწორებლად"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "აღწერა:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "ამ ფაილის ტიპისთვის ახალი აპლიკაციის დამატება."
+msgstr "ხატულას შეცვლა ამ ფაილის ტიპისთვის"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "ფაილის ტიპი '%1'"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "ფაილის ტიპის რედაქტორი"
+msgstr "ფაილის ტიპის აღწერა"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
-msgstr "ფაილის სახელის შაბლონები"
+msgstr "ფაილის სახელის ნიმუშები"
 
 #: ui/FileTypeDetails.qml:112
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "ნიმუშების გარეშე"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "მონიშნული ფაილის სახელის შაბლონს წაშლა."
+msgstr "ამ ფაილის სახელის ნიმუშის წაშლა"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "დამატება…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "მონიშნული ფაილის ტიპისთვის ახალი შაბლონის დამატება."
+msgstr "ახალი ნიმუშის დამატება მონიშნული ფაილის ტიპისთვის"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "ნიმუშის დამატება"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "მონიშნული ფაილის ტიპისთვის ახალი შაბლონის დამატება."
+msgstr "ამ ნიმუშის დამატება მონიშნული ფაილის ტიპისთვის"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
-msgstr "აპლიკაციების მისაღები მიმდევრობა"
+msgstr "აპლიკაციის პრიორიტეტები"
 
 #: ui/FileTypeDetails.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "გადალაგება"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"არჩეულს უფრო მაღალი პრიორიტეტი ანიჭებს\n"
-"პროგრამა, მისი გადატანა სიაში. შენიშვნა: ეს\n"
-"მხოლოდ იმ შემთხვევაში მოქმედებს თუ არა ფაილის ტიპი\n"
-"დაკავშირებულია ერთზე მეტ აპლიკაციასთან."
+"გადაათრიეთ ამ აპლიკაციის პრიორიტეტის შესაცვლელად. რაც მაღლაა აპლიკაცია, მით "
+"დიდია პრიორიტეტი. შენიშვნა: ეს, მხოლოდ, ეხება აპლიკაციას, თუ ფაილის ტიპი "
+"ერთზე მეტ აპლიკაციასთანაა ასოცირებული."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "ჩასწორება…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "ამ აპლიკაციის ჩასწორება"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "მონიშნული აპლიკაციის სიიდან წაშლა."
+msgstr "მონიშნული აპლიკაციის წაშლა სიიდან"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "აპლიკაციის დამატება…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "ამ ფაილის ტიპისთვის ახალი აპლიკაციის დამატება."
+msgstr "ახალი აპლიკაციის დამატება ამ ფაილის ტიპისთვის"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "გადატარება..."
+msgstr "გადატარება რაზე…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "მიმდინარე უპირატესობის მიმდევრობის სხვა ფაილის ტიპებზე გადატარება."
+msgstr "მიმდინარე უპირატესობის მიმდევრობის გადატარება სხვა ფაილის ტიპებზე"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "ფაილის ახალი ტიპის დასამატებლად აქ დააწკაპუნეთ."
+msgstr "ფაილის ახალი ტიპის დამატება"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -511,57 +470,47 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "შესაბამისი ფაილის ტიპების გარეშე"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "ფაილის ახალი ტიპის შექმნა"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "ფაილის ტიპი: %1"
+msgstr "ფაილის ტიპი:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"ჩაწერეთ ფაილის ტიპის სახელი. მაგალითად, თუ თქვენ აირჩიეთ \"სურათი\", როგორც "
-"კატეგორია და აქ აკრიფებთ \"საბაჟოს\", შეიქმნება ფაილის ტიპი \"სურათი / "
-"მორგებული\"."
+"ჩაწერეთ ან ჩაწერეთ კატეგორია და ფაილის ტიპის სახელი. მაგალითად, 'image' და "
+"'custom' შექმნის ფაილის ტიპს 'image/custom'."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "ჯგუფი:"
+msgstr "ჯგუფი"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "ტიპის სახელი:"
+msgstr "ტიპის სახელი"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "ტიპის სახელი:"
+msgstr "ტიპის სახელი"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "ფაილის ტიპის ან ნიმუშის მოძებნა..."

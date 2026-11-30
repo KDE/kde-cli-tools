@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-11-28 14:53+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-11-29 16:02+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -324,7 +324,7 @@ msgstr "Wijzig het pictogram van dit bestandstype"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "Het bestandstype '%1'"
 
 #: ui/FileTypeDetails.qml:82
 #, kde-format
@@ -342,7 +342,7 @@ msgstr "Bestandsnaampatronen"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Geen patronen"
 
 #: ui/FileTypeDetails.qml:135
 #, kde-format
@@ -409,7 +409,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
@@ -421,7 +421,7 @@ msgstr "Bewerken…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Deze toepassing bewerken"
 
 #: ui/FileTypeDetails.qml:354
 #, kde-format
@@ -476,7 +476,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "Geen overeenkomende bestandstypen"
 
 #: ui/NewTypeDialog.qml:16
 #, kde-format

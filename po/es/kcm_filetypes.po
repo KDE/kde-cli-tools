@@ -1,14 +1,14 @@
 # Spanish translations for kcm_filetypes.po package.
-# Copyright (C) 2014-2025 This file is copyright:
+# Copyright (C) 2014-2026 This file is copyright:
 # This file is distributed under the same license as the kde-cli-tools package.
 #
-# SPDX-FileCopyrightText: 2014, 2019, 2023, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2014, 2019, 2023, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2025-05-12 13:54+0100\n"
+"PO-Revision-Date: 2026-11-30 00:28+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 23.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -244,42 +244,32 @@ msgid "None"
 msgstr "Ninguna"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
 msgstr "Aplicar a…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Editor de tipos de archivo"
+msgstr "Detalles del tipo de archivo"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "&Revertir"
+msgstr "Revertir"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Eliminar"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -288,21 +278,15 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Pulse aquí para revertir este tipo de archivo a su definición inicial del "
-"sistema, lo que deshará cualquier cambio realizado en dicho tipo de archivo. "
-"Tenga en cuenta que los tipos de archivos globales del sistema no se pueden "
-"borrar. No obstante, puede vaciar su lista de patrones para reducir las "
-"posibilidades de que se usen (aunque la determinación de tipos de archivos a "
-"partir de su contenido puede acabar usándolos)."
+"Revertir este tipo de archivo a su definición inicial del sistema, lo que "
+"deshará cualquier cambio realizado en dicho tipo de archivo. Tenga en cuenta "
+"que los tipos de archivos globales del sistema no se pueden borrar. No "
+"obstante, puede vaciar su lista de patrones para reducir las posibilidades "
+"de que se usen (aunque la determinación de tipos de archivos a partir de su "
+"contenido puede acabar usándolos)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -311,50 +295,45 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Pulse aquí para borrar completamente la definición de este tipo de archivo. "
-"Esto solo se puede hacer con los tipos de archivos definidos por el usuario. "
-"No puede borrar los tipos de archivos globales del sistema. No obstante, "
-"puede vaciar su lista de patrones para reducir las posibilidades de que se "
-"usen (aunque la determinación de tipos de archivos a partir de su contenido "
-"puede acabar usándolos)."
+"Borrar completamente la definición de este tipo de archivo. Esto solo se "
+"puede hacer con los tipos de archivos definidos por el usuario. No puede "
+"borrar los tipos de archivos globales del sistema. No obstante, puede vaciar "
+"su lista de patrones para reducir las posibilidades de que se usen (aunque "
+"la determinación de tipos de archivos a partir de su contenido puede acabar "
+"usándolos)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Seleccionar un tipo de archivo por su nombre o por su extensión"
+msgstr "Seleccione un tipo de archivo para editarlo"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Descripción:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Añadir una nueva aplicación para este tipo de archivo."
+msgstr "Cambiar el icono de este tipo de archivo"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "El tipo de archivo «%1»"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Editor de tipos de archivo"
+msgstr "Descripción del tipo de archivo"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "Patrones de nombre de archivo"
@@ -363,50 +342,46 @@ msgstr "Patrones de nombre de archivo"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "No hay patrones"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Eliminar el patrón de archivo seleccionado."
+msgstr "Eliminar este patrón de nombre de archivo"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Añadir…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Añadir un nuevo patrón para el tipo de archivo seleccionado."
+msgstr "Añadir un nuevo patrón para el tipo de archivo seleccionado"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Añadir patrón"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Añadir un nuevo patrón para el tipo de archivo seleccionado."
+msgstr "Añadir este patrón para el tipo de archivo seleccionado"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "Orden de preferencia de aplicaciones"
@@ -415,91 +390,76 @@ msgstr "Orden de preferencia de aplicaciones"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Reordenar"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Asigna una prioridad más alta a la aplicación\n"
-"seleccionada, subiéndola en la lista. Nota: esto\n"
-"afecta solo a la aplicación seleccionada si el tipo\n"
-"de archivo está asociado con más de una aplicación."
+"Arrastre para cambiar la prioridad de esta aplicación. Las aplicaciones "
+"situadas más arriba tienen preferencia. Nota: esto solo afecta a la "
+"aplicación si el tipo de archivo está asociado a más de una aplicación."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Editar…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Editar esta aplicación"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Eliminar la aplicación seleccionada de la lista."
+msgstr "Eliminar esta aplicación del orden de preferencia"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Añadir aplicación…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Añadir una nueva aplicación para este tipo de archivo."
+msgstr "Añadir una nueva aplicación para este tipo de archivo"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
 msgstr "Aplicar a…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "Aplicar el orden de preferencia actual a otros tipos de archivos."
+msgstr "Aplicar el orden de preferencia actual a otros tipos de archivos"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Pulse aquí para añadir un nuevo tipo de archivo."
+msgstr "Añadir un nuevo tipo de archivo"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -515,189 +475,44 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "No hay coincidencias de tipos de archivo"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "Crear nuevo tipo de archivo"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Tipo de archivo %1"
+msgstr "Tipo de archivo:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Escriba el nombre del tipo de archivo. Por ejemplo, si ha seleccionado "
-"«image» como categoría y escribe aquí «custom», se creará el tipo de archivo "
-"«image/custom»."
+"Seleccione o escriba la categoría y el nombre del nuevo tipo de archivo. Por "
+"ejemplo, «image» y «custom» crearán el tipo de archivo «image/custom»."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Grupo:"
+msgstr "Grupo"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Nombre del tipo:"
+msgstr "Nombre del tipo"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Nombre del tipo:"
-
-#~ msgid "Search for file type or filename pattern..."
-#~ msgstr "Buscar tipo de archivo o patrón de nombre de archivo…"
-
-#~ msgid "Known Types"
-#~ msgstr "Tipos conocidos"
-
-#~ msgid ""
-#~ "Here you can see a hierarchical list of the file types which are known on "
-#~ "your system. Click on the '+' sign to expand a category, or the '-' sign "
-#~ "to collapse it. Select a file type (e.g. text/html for HTML files) to "
-#~ "view/edit the information for that file type using the controls on the "
-#~ "right."
-#~ msgstr ""
-#~ "Aquí puede ver una lista jerárquica de los tipos de archivos conocidos "
-#~ "por su sistema. Pulse el símbolo «+» para desplegar una categoría o el "
-#~ "símbolo «-» para plegarla. Seleccione un tipo de archivo (por ejemplo, "
-#~ "«text/html» para los archivos HTML) para ver o editar su información "
-#~ "usando los controles de la derecha."
-
-#~ msgid "&Remove"
-#~ msgstr "E&liminar"
-
-#~ msgid "Revert this file type to its initial system-wide definition"
-#~ msgstr "Revertir este tipo de archivo a su definición inicial del sistema"
-
-#~ msgid "Delete this file type definition completely"
-#~ msgstr "Borrar completamente la definición de este tipo de archivo"
-
-#~ msgid "Select the category under which the new file type should be added."
-#~ msgstr ""
-#~ "Seleccione la categoría bajo la que se debe añadir el nuevo tipo de "
-#~ "archivo."
-
-#~ msgid "&General"
-#~ msgstr "&General"
-
-#~ msgid "&Embedding"
-#~ msgstr "&Empotrado"
-
-#~ msgid "%1 (%2)"
-#~ msgstr "%1 (%2)"
-
-#~ msgid "Services Preference Order"
-#~ msgstr "Orden de preferencia de servicios"
-
-#~ msgid ""
-#~ "This is a list of services associated with files of the selected file "
-#~ "type. This list is shown in Konqueror's context menus when you select a "
-#~ "\"Preview with...\" option. If more than one service is associated with "
-#~ "this file type, then the list is ordered by priority with the uppermost "
-#~ "item taking precedence over the others."
-#~ msgstr ""
-#~ "Esta lista contiene los servicios asociados con los archivos del tipo "
-#~ "seleccionado Esta lista se mostrará en los menús contextuales de "
-#~ "Konqueror cuando seleccione «Previsualizar en…». Si hay más de un "
-#~ "servicio asociado con este tipo de archivo, la lista estará ordenada por "
-#~ "prioridades, teniendo preferencia sobre los demás el que esté situado más "
-#~ "arriba."
-
-#~ msgid ""
-#~ "Assigns a higher priority to the selected\n"
-#~ "service, moving it up in the list."
-#~ msgstr ""
-#~ "Asigna una prioridad más alta al servicio\n"
-#~ "seleccionado, subiéndolo en la lista."
-
-#~ msgid ""
-#~ "Assigns a lower priority to the selected\n"
-#~ "service, moving it down in the list."
-#~ msgstr ""
-#~ "Asigna una prioridad más baja al servicio\n"
-#~ "seleccionado, bajándolo en la lista."
-
-#~ msgctxt "No components associated with this file type"
-#~ msgid "None"
-#~ msgstr "Ninguno"
-
-#~ msgid "Add Service"
-#~ msgstr "Añadir servicio"
-
-#~ msgid "Select service:"
-#~ msgstr "Seleccione servicio:"
-
-#~ msgid "Left Click Action (only for Konqueror file manager)"
-#~ msgstr ""
-#~ "Acción de clic izquierdo (solo para el gestor de archivos Konqueror)"
-
-#~ msgid "Show file in embedded viewer"
-#~ msgstr "Mostrar el archivo en un visor empotrado"
-
-#~ msgid "Show file in separate viewer"
-#~ msgstr "Mostrar el archivo en un visor separado"
-
-#~ msgid ""
-#~ "Here you can configure what the Konqueror file manager will do when you "
-#~ "click on a file belonging to this group. Konqueror can display the file "
-#~ "in an embedded viewer or start up a separate application. You can change "
-#~ "this setting for a specific file type in the 'Embedding' tab of the file "
-#~ "type configuration. Dolphin  shows files always in a separate viewer"
-#~ msgstr ""
-#~ "Aquí puede configurar lo que hará el gestor de archivos Konqueror cuando "
-#~ "haga clic sobre un archivo que pertenezca a este grupo. Konqueror puede "
-#~ "mostrar el archivo en un visor empotrado o iniciar una aplicación "
-#~ "separada. Puede cambiar esta preferencia para un tipo de archivo "
-#~ "específico en la pestaña «Empotrado» de la configuración del tipo de "
-#~ "archivo. Dolphin muestra siempre los archivos en un visor separado."
-
-#~ msgid "Left Click Action in Konqueror"
-#~ msgstr "Acción de clic izquierdo en Konqueror"
-
-#~ msgid "Ask whether to save to disk instead (only for Konqueror browser)"
-#~ msgstr ""
-#~ "Preguntar si se debe guardar en el disco (solo para el navegador "
-#~ "Konqueror)"
-
-#~ msgid ""
-#~ "Here you can configure what the Konqueror file manager will do when you "
-#~ "click on a file of this type. Konqueror can either display the file in an "
-#~ "embedded viewer, or start up a separate application. If set to 'Use "
-#~ "settings for G group', the file manager will behave according to the "
-#~ "settings of the group G to which this type belongs; for instance, 'image' "
-#~ "if the current file type is image/png. Dolphin always shows files in a "
-#~ "separate viewer."
-#~ msgstr ""
-#~ "Aquí puede configurar lo que hará el gestor de archivos de Konqueror "
-#~ "cuando pulse sobre un archivo de este tipo. Konqueror puede mostrar el "
-#~ "archivo en un visor empotrado o iniciar una aplicación independiente. Si "
-#~ "se fija a «Usar las preferencias para el grupo G», el gestor de archivos "
-#~ "se comportará según las preferencias del grupo G al que pertenezca este "
-#~ "tipo de archivo; por ejemplo, será «image» si el tipo de archivo actual "
-#~ "es «image/png». Dolphin siempre muestra los archivos en un visor externo."
-
-#~ msgid "Use settings for '%1' group"
-#~ msgstr "Usar las preferencias del grupo «%1»"
+msgstr "Nombre del tipo"

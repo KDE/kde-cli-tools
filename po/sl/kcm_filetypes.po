@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2023-05-16 07:52+0200\n"
+"PO-Revision-Date: 2026-11-29 21:39+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -258,42 +258,32 @@ msgid "None"
 msgstr "Ni programov"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "Uveljavi na..."
+msgstr "Uveljavi na…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Urejevalnik vrst datotek"
+msgstr "Podrobnosti vrste datoteke"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "Pov&rni"
+msgstr "Povrni"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Odstrani"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -302,19 +292,15 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Kliknite na ta gumb, če želite povrniti to vrsto datotek na začetno "
-"sistemsko določilo, kar razveljavi vse spremembe te vrste datotek. Sistemsko "
-"določenih vrst datotek ni mogoče izbrisati. Le-tem lahko izpraznite seznam "
-"vzorcev imen datotek. Tako bo možnost uporabe teh vrst datotek čim manjša."
+"Povrnite ti vrsti datoteke na njeno prvotno sistemsko opredelitev, s čimer "
+"razveljavite vse spremembe, ki so bile na njej izvedene. Upoštevajte, da "
+"sistemskih vrst datotek ni mogoče izbrisati. Lahko pa izpraznite njihov "
+"seznam vzorcev in tako zmanjšate verjetnost njihove uporabe (vendar jih "
+"postopek določanja vrste datoteke na podlagi njene vsebine vseeno lahko "
+"uporabi)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -323,49 +309,44 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Kliknite na ta gumb, če želite to določilo vrste datotek popolnoma "
-"izbrisati. To je mogoče le za uporabniško določene vrste datotek, saj "
-"sistemsko določenih vrst datotek ni mogoče izbrisati. Le-tem lahko "
-"izpraznite seznam vzorcev imen datotek. Tako bo možnost uporabe teh vrst "
-"datotek čim manjša."
+"Popolnoma izbrišite to definicijo vrste datoteke. To je mogoče le pri vrstah "
+"datotek, ki jih je določil uporabnik. Vrst datotek na sistemski ravni ni "
+"mogoče izbrisati. Lahko pa izpraznite njihov seznam vzorcev in s tem "
+"zmanjšate verjetnost njihove uporabe (vendar jih postopek določanja vrste "
+"datoteke na podlagi njene vsebine vseeno lahko uporabi)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Izberite vrsto datotek po imenu ali priponi"
+msgstr "Izberite vrsto datoteke za urejanje"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Opis:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Dodaj nov program za to vrsto datotek."
+msgstr "Spremenite ikono te vrste datoteke"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "Vrsta datoteke '%1'"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Urejevalnik vrst datotek"
+msgstr "Opis vrste datoteke"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "Vzorci imen datotek"
@@ -374,207 +355,179 @@ msgstr "Vzorci imen datotek"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Ni vzorcev"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Odstrani izbrani vzorec imen datotek."
+msgstr "Odstrani ta vzorec imen datotek"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Dodaj…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Dodaj nov vzorec za izbrano vrsto datotek."
+msgstr "Dodaj nov vzorec za izbrano vrsto datoteke"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Dodaj vzorec"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Dodaj nov vzorec za izbrano vrsto datotek."
+msgstr "Dodaj ta vzorec izbrani vrsti datoteke"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
-msgstr "Vrstni red programov"
+msgstr "Prednostni vrstni red"
 
 #: ui/FileTypeDetails.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Ponovno razvrsti"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Izbranemu programu dodeli višjo prednost,\n"
-"tako da ga premakne po seznamu navzgor.\n"
-"Opomba: če je vrsta datotek povezana z več\n"
-"kot enim programom, to vpliva le na izbrani\n"
-"program."
+"Povlecite za spremembo prednosti te aplikacije. Aplikacije, ki so višje na "
+"seznamu, imajo prednost. Opomba: To vpliva na aplikacijo le, če je vrsta "
+"datoteke povezana z več kot eno aplikacijo."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Uredi…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Uredi to aplikacijo"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Odstrani izbrani program s seznama."
+msgstr "Odstrani to aplikacijo iz vrstnega reda prednosti"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Dodaj aplikacijo…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Dodaj nov program za to vrsto datotek."
+msgstr "Dodaj novo aplikacijo za to vrsto datotek"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "Uveljavi na..."
+msgstr "Uveljavi na…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "Uveljavi trenutni vrstni red preferenc na druge zvrsti datotek."
+msgstr "Uporabi trenutni vrstni red prednosti za druge vrste datotek"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Kliknite sem, če želite dodati novo vrsto datotek."
+msgstr "Dodaj novo vrsto datoteke"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
 "pattern will appear in the list. Alternatively, enter a part of a file type "
 "name as it appears in the list."
 msgstr ""
-"Vnesite del vzorca imen datotek in na seznamu bodo izpisane datoteke, ki "
-"ustrezajo vzorcu. Vnesete lahko tudi del imena vrste datotek."
+"Vnesite del vzorca imena datoteke; na seznamu se bodo prikazale le tiste "
+"vrste datotek, katerih vzorec se ujema z vnosom. Lahko pa vnesete tudi del "
+"imena vrste datoteke, kot je prikazano na seznamu."
 
 #: ui/main.qml:185
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "Ni ujemajočih se vrst datotek"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
-msgstr "Ustvari novo vrsto datotek"
+msgstr "Ustvari novo vrsto datoteke"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Vrsta datotek: %1"
+msgstr "Vrsta datoteke:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Vnesite ime vrste datotek. Na primer, če ste za kategorijo izbrali »image« "
-"in sem vnesete »po_meri«, bo ustvarjena vrsta datotek »image/po_meri«."
+"Izberite ali vnesite kategorijo in ime nove vrste datoteke. Na primer, z "
+"vnosom 'image' in 'custom' boste ustvarili vrsto datoteke 'image/custom'."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Skupina:"
+msgstr "Skupina"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Ime vrste:"
+msgstr "Vnesite ime"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Ime vrste:"
+msgstr "Vnesite ime"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "Išči za vrsto datoteke ali vzorec imena datoteke..."
