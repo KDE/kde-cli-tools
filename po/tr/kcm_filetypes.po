@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-11-23 18:13+0300\n"
+"PO-Revision-Date: 2026-11-30 21:36+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -250,42 +250,32 @@ msgid "None"
 msgstr "Yok"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "Şuna Uygula…"
+msgstr "Şuna Uygula"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Dosya Türü Düzenleyicisi"
+msgstr "Dosya Türü Ayrıntıları"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "Es&ki Haline Döndür"
+msgstr "Eski Haline Döndür"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Kaldır"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -294,20 +284,14 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Bu dosya türünün ayarlarını varsayılan sistem ayarlarına geri almak ve "
-"yapılan ilgili değişiklikleri silmek için buraya tıklayın. Sistem genel "
-"ayarları dosya türleri silinemez, ancak isterseniz ilgili eylem listesini "
-"boşaltarak kullanılmalarını engelleyebilirsiniz (yine de dosya içeriğine "
-"bakarak etkin olan bazı eylemler çalışmayı sürdürebilir)."
+"Bu dosya türünün ayarlarını varsayılan sistem ayarlarına geri alın ve "
+"yapılan ilgili değişiklikleri silin. Sistem genel ayarları dosya türleri "
+"silinemez, ancak isterseniz ilgili eylem listesini boşaltarak "
+"kullanılmalarını engelleyebilirsiniz (yine de dosya içeriğine bakarak etkin "
+"olan bazı eylemler çalışmayı sürdürebilir)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -316,101 +300,92 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Bu dosya türünün tanımını tamamen silmek için bu seçeneği kullanabilirsiniz. "
-"Bu seçenek yalnızca kullanıcı tarafında tanımlanmış dosya türleri için "
-"geçerlidir. Sistem genel ayarları dosya tipleri silinemez; ancak isterseniz "
-"ilgili eylem listesini boşaltarak kullanılmalarını engelleyebilirsiniz (yine "
-"de dosya içeriğine bakarak etkin olan bazı eylemler çalışmayı sürdürebilir)."
+"Bu dosya türünün tanımını tamamen silin. Bu seçenek yalnızca kullanıcı "
+"tarafında tanımlanmış dosya türleri için geçerlidir. Sistem genel ayarları "
+"dosya tipleri silinemez; ancak isterseniz ilgili eylem listesini boşaltarak "
+"kullanılmalarını engelleyebilirsiniz (yine de dosya içeriğine bakarak etkin "
+"olan bazı eylemler çalışmayı sürdürebilir)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Ad ile veya uzantı ile bir dosya türü seçin"
+msgstr "Düzenlemek için bir dosya türü seç"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Açıklama:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Bu dosya türü için yeni bir uygulama ekle."
+msgstr "Bu dosya türünün simgesini değiştir"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "“%1” dosya türü"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Dosya Türü Düzenleyicisi"
+msgstr "Dosya türü düzenleyicisi"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
-msgstr "Dosya Adı Dizgileri"
+msgstr "Dosya adı dizgileri"
 
 #: ui/FileTypeDetails.qml:112
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Dizgi yok"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Seçili dosya adı dizgisini kaldır."
+msgstr "Bu dosya adı dizgisini kaldır"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Ekle…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Seçili dosya türü için yeni bir dizgi ekleyin."
+msgstr "Seçili dosya türü için yeni bir dizgi ekle"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Dizgi Ekle"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Seçili dosya türü için yeni bir dizgi ekleyin."
+msgstr "Seçili dosya türüne yeni bir dizgi ekle"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "Uygulama Tercih Sırası"
@@ -419,91 +394,76 @@ msgstr "Uygulama Tercih Sırası"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Yeniden Sırala"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Seçili uygulamayı listenin daha yukarısına alarak, ona\n"
-"daha yüksek bir öncelik kazandırır. Not: Dosya türü birden\n"
-"fazla uygulamayla ilişkilendirilmişse, bu işlem yalnızca seçili\n"
-"uygulamayı etkileyecektir."
+"Bu uygulamanın önceliğini değiştirmek için sürükleyin. Daha üstteki "
+"uygulamalar önceliklidir. Not: Bu, yalnızca dosya türünün birden fazla "
+"uygulamayla ilişkili olması durumunda uygulamayı etkiler."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Düzenle…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Bu uygulamayı düzenle"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Seçili uygulamayı listeden çıkar."
+msgstr "Tercih sırasından bu uygulamayı kaldır"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Uygulama Ekle…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Bu dosya türü için yeni bir uygulama ekle."
+msgstr "Bu dosya türü için yeni bir uygulama ekle"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
 msgstr "Şuna Uygula…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "Geçerli tercih sıralamasını diğer dosya türlerine uygulayın."
+msgstr "Geçerli tercih sıralamasını diğer dosya türlerine uygula"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Yeni bir dosya türü eklemek için buraya tıklayınız."
+msgstr "Yeni dosya türü ekle"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -518,57 +478,47 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "Eşleşen dosya türü yok"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "Yeni Dosya Türü Oluştur"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Dosya türü %1"
+msgstr "Dosya türü:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Bir dosya türü adı yazın. Örneğin, eğer kategori olarak “image” ögesini "
-"seçip “custom” seçeneğini belirtirseniz dosya türü “image/custom” dosya türü "
-"olarak oluşturulacaktır."
+"Yeni dosya türünün kategorisini ve adını seçin veya yazın. Örneğin, “image” "
+"ve “custom”, “image/custom” dosya türünü yaratacaktır."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Grup:"
+msgstr "Grup"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Tür adı:"
+msgstr "Tür adı"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Tür adı:"
+msgstr "Tür adı"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "Dosya türü veya dosya adı dizgisi ara…"

@@ -205,21 +205,7 @@
 >Dès que vous l'aurez sélectionné, les caractéristiques du type &MIME; apparaitront dans la partie droite de la fenêtre du module.</para>
 
 <para
->Vous remarquerez que les valeurs actuelles sont divisées en deux onglets : <guilabel
->Général</guilabel
-> et <guilabel
->Intégration</guilabel
->.</para>
-
-<variablelist>
-<varlistentry>
-<term
-><guilabel
->Général</guilabel
-></term>
-<listitem>
-<para
->Les 4 propriétés pour chaque type &MIME; sont définies dans cet onglet : </para>
+>Il y a 4 propriétés pour chaque type &MIME; : </para>
 
 <orderedlist>
 <listitem
@@ -247,20 +233,6 @@
 > : détermine les applications associées à ce type &MIME;.</para
 ></listitem>
 </orderedlist>
-</listitem>
-</varlistentry>
-
-<varlistentry>
-<term
-><guilabel
->Onglet Intégration</guilabel
-></term>
-<listitem>
-<para
->L'onglet Intégration vous permet de déterminer si un fichier sera affiché à l'intérieur du gestionnaire de fichiers ou séparément, en démarrant l'application associée.</para>
-</listitem>
-</varlistentry>
-</variablelist>
 
 </sect3>
 
@@ -456,76 +428,6 @@
 >Descendre</guibutton
 > pour déclasser une application plutôt que la supprimer totalement. Ceci vous assure une solution de secours pour ouvrir les fichiers associés au cas où votre application préférée venait à ne plus fonctionner.</para
 ></tip>
-
-</sect3>
-
-<sect3 id="file-assoc-embedding">
-<title
->Intégration</title>
-<para
->Ces paramètres ne s'appliquent qu'au gestionnaire de fichiers &konqueror; ; &dolphin; étant incapable d'utiliser l'affichage intégré, il ouvre le fichier directement dans l'application associée.</para>
-<para
->Par un clic sur l'onglet <guilabel
->Intégration</guilabel
->, quatre boutons radios vous seront présentés dans le groupe <guilabel
->Action du clic gauche dans Konqueror</guilabel
->. Ils déterminent la façon dont le gestionnaire de fichiers affichera le type « &MIME; » sélectionné :</para>
-
-<variablelist>
-<varlistentry
-><term
->Afficher le fichier dans l'afficheur intégré</term>
-<listitem
-><para
->En choisissant cette option, le fichier sera affiché <emphasis
->à l'intérieur même</emphasis
-> de la fenêtre du gestionnaire de fichiers.</para
-></listitem
-></varlistentry>
-<varlistentry
-><term
->Afficher le fichier hors du programme</term>
-<listitem
-><para
->Cela provoquera la création d'une fenêtre séparée lors de l'affichage de ce type « &MIME; ».</para
-></listitem
-></varlistentry>
-<varlistentry
-><term
->Utiliser la configuration du groupe « application »</term>
-<listitem
-><para
->Ceci provoquera l'utilisation par le type « &MIME;  » des paramètres du groupe des types « &MIME;  ». Si vous modifiez un type « &MIME;  » du groupe « audio », alors, les paramètres du groupe « audio » seront utilisés.</para
-></listitem
-></varlistentry>
-<varlistentry
-><term
->Demander s'il faut enregistrer sur le disque à la place</term>
-<listitem
-><para
->Ce paramètre s'applique uniquement à &konqueror; en mode navigation et détermine si le fichier sera affiché de manière intégrée ou s'il vous sera demandé de l'enregistrer sur le disque.</para
-></listitem
-></varlistentry>
-</variablelist>
-
-<para
->En dessous se trouve une liste nommée <guilabel
->Ordre de préférence pour les services</guilabel
->.</para>
-
-<para
->Quand vous utilisez un gestionnaire de fichiers comme &dolphin; ou &konqueror;, vous pouvez faire un clic <mousebutton
->droit</mousebutton
-> de la souris. Un menu s'ouvrira avec une entrée marquée <guimenu
->Ouvrir avec...</guimenu
->. Cette boite de dialogue affichera la liste des applications présentes sous ce menu dans leurs ordres d'apparitions.</para>
-
-<para
->Vous pouvez modifier cet ordre grâce aux boutons <guibutton
->Monter</guibutton
-> et <guibutton
->Descendre</guibutton
->.</para>
 
 </sect3>
 
