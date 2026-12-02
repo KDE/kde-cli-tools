@@ -230,42 +230,32 @@ msgid "None"
 msgstr "无"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "应用到..."
+msgstr "应用到…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "文件类型"
+msgstr "文件类型详情"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "还原(&R)"
+msgstr "还原"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr "删除"
+msgstr "移除"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -274,19 +264,13 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"点击这里可将此文件类型的定义还原为系统全局的初始值，这将撤销您对此文件类型所"
-"作的所有改变。请注意系统全局的文件类型定义无法被删除，不过您可以清空相应的模"
-"式列表以将其涉及的用途最小化(但当根据文件内容确定文件类型时，还会应用此类定"
+"将此文件类型的定义还原为系统全局的初始值，这将撤销您对此文件类型所作的所有更"
+"改。请注意系统全局的文件类型定义无法被删除，不过您可以清空相应的模式列表以将"
+"其涉及的用途最小化 (但当根据文件内容确定文件类型时，系统可能仍会应用此类定"
 "义)。"
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -295,47 +279,42 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"点击这里可完全删除此文件类型的定义。这操作仅对用户自定义的文件类型有用，系统"
-"全局的文件类型不能被删除，不过您可以清空相应的模式列表以将其涉及的用途最小化"
-"(但当根据文件内容确定文件类型时，还会应用此类定义)。"
+"完全删除此文件类型的定义。这操作仅对用户自定义的文件类型有用，系统全局的文件"
+"类型不能被删除，不过您可以清空相应的模式列表以将其涉及的用途最小化 (但当根据"
+"文件内容确定文件类型时，系统可能仍会应用此类定义)。"
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "按名字或扩展名来选择文件类型"
+msgstr "选择要编辑的文件类型"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "描述："
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "为此文件类型添加新的程序。"
+msgstr "更改此文件类型的图标"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "“%1”文件类型"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "文件类型"
+msgstr "文件类型描述"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "文件名模式"
@@ -344,142 +323,123 @@ msgstr "文件名模式"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "没有模式"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "删除选中的文件名模式。"
+msgstr "移除此文件名模式。"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "添加…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "为选中的文件类型添加一个新的模式。"
+msgstr "为所选文件类型添加新模式"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "添加模式"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "为选中的文件类型添加一个新的模式。"
+msgstr "添加此模式到所选文件类型"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
-msgstr "程序优先顺序"
+msgstr "应用程序优先顺序"
 
 #: ui/FileTypeDetails.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "重新排序"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"提高选中的程序的优先级，在列表中\n"
-"上移它。注意：如果这个文件类型和多个\n"
-"程序关联，这仅影响选中的程序。"
+"拖动以更改此应用程序的优先顺序。位置越靠上，优先级越高。注意：仅当文件类型与"
+"多个应用程序关联时，此设置才会影响该应用程序。"
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "编辑…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "编辑此应用程序"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "从列表中删除选中的程序。"
+msgstr "从优先顺序中移除此应用程序"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "添加应用程序…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "为此文件类型添加新的程序。"
+msgstr "为此文件类型添加新的应用程序"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "应用到..."
+msgstr "应用到…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "应用当前首选项顺序到其他文件类型"
+msgstr "应用当前优先顺序到其他文件类型"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "单击此处可以添加新的文件类型。"
+msgstr "添加新的文件类型"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -493,82 +453,44 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "没有匹配的文件类型"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "创建新的文件类型"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "文件类型 %1"
+msgstr "文件类型："
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"输入文件类型的名称。例如，如果您在组中选择“image”，并在此输入“custom”，将创建"
-"一个“image/custom”文件类型。"
+"选择或输入类别和新文件类型的名称。例如，输入“image”和“custom”将创建文件类"
+"型“image/custom”。"
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "组："
+msgstr "分组"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "类型名："
+msgstr "类型名称"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "类型名："
-
-#~ msgid "Search for file type or filename pattern..."
-#~ msgstr "搜索文件类型或文件名模式..."
-
-#~ msgid "Known Types"
-#~ msgstr "已知类型"
-
-#~ msgid ""
-#~ "Here you can see a hierarchical list of the file types which are known on "
-#~ "your system. Click on the '+' sign to expand a category, or the '-' sign "
-#~ "to collapse it. Select a file type (e.g. text/html for HTML files) to "
-#~ "view/edit the information for that file type using the controls on the "
-#~ "right."
-#~ msgstr ""
-#~ "您可以看到在您系统上安装的文件类型的分级列表。在“+”符号上单击以展开某个类"
-#~ "别，或者在“-”上单击来折叠它。选择一个文件类型(例如 text/html 表示的 HTML "
-#~ "文件)，用右侧的控制按钮来查看和编辑这种文件类型的信息。"
-
-#~ msgid "&Remove"
-#~ msgstr "删除(&R)"
-
-#~ msgid "Revert this file type to its initial system-wide definition"
-#~ msgstr "将此文件类型的定义还原为系统全局的初始值"
-
-#~ msgid "Delete this file type definition completely"
-#~ msgstr "完全删除此文件类型定义"
-
-#~ msgid "Select the category under which the new file type should be added."
-#~ msgstr "选择新建的文件类型应属的组。"
+msgstr "类型名称"
