@@ -10,38 +10,38 @@
 # Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2008, 2009.
 # Franklin Weng <franklin@mail.everfocus.com.tw>, 2010, 2014.
 # pan93412 <pan93412@gmail.com>, 2019.
-# Kisaragi Hiu <mail@kisaragi-hiu.com>, 2023.
+# SPDX-FileCopyrightText: 2023, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2023-05-28 16:36+0900\n"
+"PO-Revision-Date: 2026-12-02 18:48+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
-"Language-Team: Chinese <zh-l10n@linux.org.tw>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.04.1\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Franklin Weng"
+msgstr "Franklin Weng, Kisaragi Hiu"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "franklin@goodhorse.idv.tw"
+msgstr "franklin@goodhorse.idv.tw, mail@kisaragi-hiu.com"
 
 #: filetypedetails.cpp:50
 #, kde-format
 msgid ""
 "This button displays the icon associated with the selected file type. Click "
 "on it to choose a different icon."
-msgstr "這個按鈕顯示和選中的文件類型關聯的圖示. 按下它以選擇一個新的圖示."
+msgstr "這個按鈕顯示和所選的檔案類型關聯的圖示。按下它以選擇一個新的圖示。"
 
 #: filetypedetails.cpp:56
 #, kde-format
@@ -62,12 +62,12 @@ msgstr ""
 #: filetypedetails.cpp:76 kservicelistwidget.cpp:88
 #, kde-format
 msgid "Add..."
-msgstr "增加..."
+msgstr "新增..."
 
 #: filetypedetails.cpp:81
 #, kde-format
 msgid "Add a new pattern for the selected file type."
-msgstr "為選中的文件類型添加一個新的樣式."
+msgstr "為所選的檔案類型新增樣式。"
 
 #: filetypedetails.cpp:83 kservicelistwidget.cpp:102
 #, kde-format
@@ -77,7 +77,7 @@ msgstr "移除"
 #: filetypedetails.cpp:88
 #, kde-format
 msgid "Remove the selected filename pattern."
-msgstr "刪除選中的檔案名稱樣式。"
+msgstr "移除所選的檔案名稱樣式。"
 
 #: filetypedetails.cpp:99
 #, kde-format
@@ -91,8 +91,8 @@ msgid ""
 "'HTML Page'). This description will be used by applications like Konqueror "
 "to display directory content."
 msgstr ""
-"在這裡輸入選中的文件類型的簡要描述 (例如 'HTML 頁面'). 這個描述會被Konqueror "
-"這樣的應用用來顯示目錄內容."
+"在這裡輸入所選檔案類型的簡要描述（例如「HTML 頁面」）。這個描述會被 "
+"Konqueror 這樣的應用程式用來顯示目錄內容。"
 
 #: filetypedetails.cpp:148
 #, kde-format
@@ -102,12 +102,12 @@ msgstr "新增副檔名"
 #: filetypedetails.cpp:148
 #, kde-format
 msgid "Extension:"
-msgstr "副檔名:"
+msgstr "副檔名："
 
 #: filetypedetails.cpp:180
 #, kde-format
 msgid "File type %1"
-msgstr "檔案型態 %1"
+msgstr "檔案類型 %1"
 
 #: keditfiletype.cpp:110
 #, kde-format
@@ -118,12 +118,12 @@ msgstr "檔案型態編輯器"
 #, kde-format
 msgid ""
 "KDE file type editor - simplified version for editing a single file type"
-msgstr "KDE 檔案類別編輯器 - 簡易版用於編輯單一檔案類別"
+msgstr "KDE 檔案類型編輯器 - 簡易版，用於編輯單一檔案類型"
 
 #: keditfiletype.cpp:114
 #, kde-format
 msgid "(c) 2000, KDE developers"
-msgstr "(c) 2000, KDE 發展團隊"
+msgstr "(c) 2000, KDE 開發團隊"
 
 #: keditfiletype.cpp:115
 #, kde-format
@@ -138,12 +138,12 @@ msgstr "David Faure"
 #: keditfiletype.cpp:122
 #, kde-format
 msgid "Makes the dialog transient for the window specified by winid"
-msgstr "讓 winid 指定視窗的對話盒設為透明"
+msgstr "讓對話框變為 winid 所指定視窗的暫時視窗"
 
 #: keditfiletype.cpp:124
 #, kde-format
 msgid "File type to edit (e.g. text/html)"
-msgstr "要編輯的檔案類型 (例如 text/html)"
+msgstr "要編輯的檔案類型（例如 text/html）"
 
 #: keditfiletype.cpp:155
 #, kde-format
@@ -153,12 +153,12 @@ msgstr "%1 檔案"
 #: keditfiletype.cpp:178
 #, kde-format
 msgid "Edit File Type %1"
-msgstr "編輯檔案類別 %1"
+msgstr "編輯檔案類型 %1"
 
 #: keditfiletype.cpp:180
 #, kde-format
 msgid "Create New File Type %1"
-msgstr "建立新的檔案類別 %1"
+msgstr "建立新的檔案類型 %1"
 
 #: kservicelistwidget.cpp:42
 #, kde-format
@@ -174,9 +174,9 @@ msgid ""
 "then the list is ordered by priority with the uppermost item taking "
 "precedence over the others."
 msgstr ""
-"這是關聯於檔案類別的應用程式之列表。當您選擇 \"以...開啟\" 時，這個列表會出現"
-"在 Konqueror 的快顯目錄中。如果有多於一個應用程式，這個列表會依據這邊的順序排"
-"列。"
+"這是與所選檔案類型的檔案關聯的應用程式列表。當您選擇「開啟方式…」時，這個列表"
+"便會出現於 Konqueror 的內文選單中。如果有多於一個應用程式，列表會依據優先順序"
+"排列。"
 
 #: kservicelistwidget.cpp:65
 #, kde-format
@@ -191,10 +191,10 @@ msgid ""
 "only affects the selected application if the file type is\n"
 "associated with more than one application."
 msgstr ""
-"要提升指定服務的優先等級,\n"
-"請將之往上移動.\n"
-"注意: 如果檔案類別關聯於多個應用程式,\n"
-"這只會影響指定的應用程式."
+"要提升指定應用程式的優先等級，\n"
+"請將之往上移動。\n"
+"請注意：如果檔案類別關聯於多個應用程式，\n"
+"這只會影響指定的應用程式。"
 
 #: kservicelistwidget.cpp:77
 #, kde-format
@@ -209,15 +209,15 @@ msgid ""
 "only affects the selected application if the file type is\n"
 "associated with more than one application."
 msgstr ""
-"要降低指定程式的優先等級,\n"
-"請將之往下移動.\n"
-"注意: 如果檔案類別關聯於多個應用程式,\n"
-"這只會影響指定的應用程式."
+"要降低指定應用程式的優先等級，\n"
+"請將之往下移動。\n"
+"請注意：如果檔案類型關聯於多個應用程式，\n"
+"這只會影響指定的應用程式。"
 
 #: kservicelistwidget.cpp:93
 #, kde-format
 msgid "Add a new application for this file type."
-msgstr "為這個文件類別添加新的應用程式."
+msgstr "為這個檔案類型新增應用程式。"
 
 #: kservicelistwidget.cpp:95
 #, kde-format
@@ -227,12 +227,12 @@ msgstr "編輯..."
 #: kservicelistwidget.cpp:100
 #, kde-format
 msgid "Edit command line of the selected application."
-msgstr "編輯選定應用程式的命令列."
+msgstr "編輯已選應用程式的命令列。"
 
 #: kservicelistwidget.cpp:107
 #, kde-format
 msgid "Remove the selected application from the list."
-msgstr "刪除列表中選中的應用程式."
+msgstr "從列表移除已選的應用程式。"
 
 #: kservicelistwidget.cpp:128 ui/FileTypeDetails.qml:242
 #, kde-format
@@ -241,42 +241,32 @@ msgid "None"
 msgstr "無"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
 msgstr "套用到…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "檔案型態編輯器"
+msgstr "檔案型態詳細資料"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "返回(&R)"
+msgstr "回復"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "移除"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -285,18 +275,12 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"點擊此處將此檔案的型態返回原始的系統定義，也就是將所做的修改全部取消。注意系"
-"統檔案型態是不能刪除的，不過您可以將樣式清單清空，盡量避免被用到此型態（若是"
-"依據檔案內容來判斷，則還是有可能會使用此型態）。"
+"將此檔案的型態回復到原本的系統定義，也就是將所做的修改全部取消。請注意，系統"
+"檔案型態是不能刪除的，不過您可以將樣式清單清空，來盡量避免它們被使用（但依據"
+"檔案內容判斷檔案類型時仍有可能使用到它們）。"
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -305,47 +289,42 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"點擊此處以完全刪除檔案型態定義。只有使用者定義的檔案型態可以刪除，系統定義的"
-"檔案型態不行。不過您可以清空檔案型態的樣式清單，盡量避免被用到此型態（若是依"
-"據檔案內容來判斷，則還是有可能會使用此型態）。"
+"完全刪除檔案型態定義。只有使用者定義的檔案型態可以刪除，系統定義的檔案型態不"
+"行。不過您可以將檔案型態的樣式清單清空，來盡量避免它們被使用（但依據檔案內容"
+"判斷檔案類型時仍有可能使用到它們）。"
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "選擇依據檔案名稱或延伸檔名選擇檔案類別"
+msgstr "選擇要編輯的檔案類型"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "描述："
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "為這個文件類別添加新的應用程式."
+msgstr "變更這個檔案類型的圖示"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "「%1」檔案類型"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "檔案型態編輯器"
+msgstr "檔案類型描述"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "檔案名稱樣式"
@@ -354,50 +333,46 @@ msgstr "檔案名稱樣式"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "沒有樣式"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "刪除選中的檔案名稱樣式。"
+msgstr "移除這個檔案名稱樣式"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "新增…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "為選中的文件類型添加一個新的樣式."
+msgstr "為所選檔案類型新增樣式"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "新增樣式"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "為選中的文件類型添加一個新的樣式."
+msgstr "將此樣式加到所選檔案類型"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "應用程式優先順序"
@@ -406,91 +381,75 @@ msgstr "應用程式優先順序"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "重新排序"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"要提升指定服務的優先等級,\n"
-"請將之往上移動.\n"
-"注意: 如果檔案類別關聯於多個應用程式,\n"
-"這只會影響指定的應用程式."
+"拖曳來變更這個應用程式的優先順序。比較上面的應用程式較為優先。請注意：如果檔"
+"案類型與多於一個應用程式關聯，則只會影響此應用程式。"
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "編輯…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "編輯這個應用程式"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "刪除列表中選中的應用程式."
+msgstr "從優先順序移除這個應用程式"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "新增應用程式…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "為這個文件類別添加新的應用程式."
+msgstr "為這個檔案類型新增應用程式"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
 msgstr "套用到…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "套用目前的偏好排序到別的檔案類型。"
+msgstr "將目前優先順序套用到其他檔案類型"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "點選這裡新增加檔案類型"
+msgstr "新增檔案類型"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -504,56 +463,47 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "沒有符合的檔案類型"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
-msgstr "增加新的檔案類別"
+msgstr "建立新的檔案類型"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "檔案型態 %1"
+msgstr "檔案類型："
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"輸入檔案型態的名稱。例如，如果您要選擇「image」類別，而您在此輸入 custom，則"
-"會建立 'image/custom' 型態。"
+"選取或輸入新檔案類型的分類與名稱。舉例來說，'image' 和 'custom' 會建立名為 "
+"'image/custom' 的檔案類型。"
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "群組:"
+msgstr "群組"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "類型名稱:"
+msgstr "類型名稱"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "類型名稱:"
+msgstr "類型名稱"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "搜尋檔案型態或檔名樣式…"
