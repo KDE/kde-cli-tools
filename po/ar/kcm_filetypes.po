@@ -1,6 +1,6 @@
 # translation of filetypes.po to Arabic
 # translation of filetypes.po to
-# SPDX-FileCopyrightText: 2008, 2022, 2023, 2025 zayed <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2008, 2022-2023, 2025-2026 zayed <zayed.alsaidi@gmail.com>
 # محمد سعد  Mohamed SAAD <metehyi@free.fr>, 2006.
 # AbdulAziz AlSharif <a.a-a.s@hotmail.com>, 2007.
 # Youssef Chahibi <chahibi@gmail.com>, 2007.
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2025-08-03 12:03+0400\n"
+"PO-Revision-Date: 2026-12-03 14:34+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -242,42 +242,32 @@ msgid "None"
 msgstr "لا يوجد"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "طبّق على..."
+msgstr "طبّق على…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "محرر نوع الملف"
+msgstr "تفاصيل نوع الملف"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "ا&سترجع"
+msgstr "استرجع"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "أزل"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -286,19 +276,13 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"انقر هنا لاسترجاع حالة هذا النوع إلى تعريفه المبدئي system-wide و إلغاء أي "
-"تعديل عليه. لاحظ أن نوع ملف system-wide لا يمكن إزالته، ولكن يمكن تفريغ "
-"قائمة أنماطه لتقلل من احتمالية استخدمها (لكن تحديد نوع الملف من محتويات ملف "
-"يمكن أن ينتهي باستخدامها على كل حال)."
+"أعِد نوع الملف هذا إلى تعريفه المبدئي على مستوى النظام، مما يلغي أي تغييرات "
+"أُجريت على نوع الملف. لاحظ أن أنواع الملفات على مستوى النظام لا يمكن حذفها. "
+"يمكنك مع ذلك إفراغ قائمة أنماطها، لتقليل فرص استخدامها (لكن تحديد نوع الملف "
+"من محتويات الملف قد ينتهي به الأمر باستخدامها)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -307,48 +291,43 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"انقر هنا لحذف هذا النوع بالكامل.  هذا ممكن للأنواع المعرفة بواسطة المستخدم، "
-"أما نوع ملف system-wide لا يمكن إزالته، ولكن يمكن تفريغ قائمة أنماطه لتقلل "
-"من احتمالية استخدمها (لكن تحديد نوع الملف من محتويات ملف يمكن أن ينتهي "
-"باستخدامها على كل حال)."
+"احذف تعريف نوع الملف هذا بالكامل. هذا ممكن فقط لأنواع الملفات المعرّفة من "
+"المستخدم. أنواع الملفات على مستوى النظام لا يمكن حذفها. يمكنك مع ذلك إفراغ "
+"قائمة أنماطها، لتقليل فرص استخدامها (لكن تحديد نوع الملف من محتويات الملف قد "
+"ينتهي به الأمر باستخدامها)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "اختر نوع الملف حسب الاسم أو الامتداد"
+msgstr "اختر نوع ملف لتحريره"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "الوصف:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "أضف تطبيق جديد لهذا النوع من الملفات."
+msgstr "غيّر أيقونة نوع الملف هذا"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "نوع الملف '%1'"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "محرر نوع الملف"
+msgstr "وصف نوع الملف"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "أنماط أسماء الملفات"
@@ -357,50 +336,46 @@ msgstr "أنماط أسماء الملفات"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "لا أنماط"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "أزل نمط اسم الملف المختار"
+msgstr "أزل نمط اسم الملف هذا"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "أضف…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "أضف نمط جديد لنوع الملف المختار."
+msgstr "أضف نمط جديد لنوع الملف المختار"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "أضف نمطًا"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "أضف نمط جديد لنوع الملف المختار."
+msgstr "أضف هذا النمط إلى نوع الملف المحدد"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "ترتيب تفضيلات التطبيقات"
@@ -409,91 +384,75 @@ msgstr "ترتيب تفضيلات التطبيقات"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "أعد الترتيب"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"يعطي أولوية أعلى للتطبيق المختار، \n"
-"رافعًا إياه إلى أعلى القائمة. ملاحظة:\n"
-"هذا يؤثر على التطبيق المحدد فقط في حال كان\n"
-"نوع الملف مرتبطًا مع أكثر من تطبيق."
+"اسحب لتغيير أولوية هذا التطبيق. التطبيقات الأعلى تأخذ الأسبقية. ملاحظة: يؤثر "
+"هذا على التطبيق فقط إذا كان نوع الملف مرتبطًا بأكثر من تطبيق واحد."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "حرّر…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "حرّر هذا التطبيق"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "أزل التطبيق المختار من القائمة."
+msgstr "أزل هذا التطبيق من ترتيب التفضيل"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "أضف تطبيقًا…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "أضف تطبيق جديد لهذا النوع من الملفات."
+msgstr "أضف تطبيق جديد لهذا النوع من الملفات"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "طبّق على..."
+msgstr "طبّق على…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "طبّق ترتيب التفضيل الحالي على أنواع الملفات الأخرى."
+msgstr "طبّق ترتيب التفضيل الحالي على أنواع الملفات الأخرى"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "انقر هنا لإضافة نوع ملف جديد."
+msgstr "أضف نوع ملف جديدًا"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
@@ -507,56 +466,47 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "لا أنواع ملفات مطابقة"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "أنشئ نوع ملف جديد"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "نوع الملف %1"
+msgstr "نوع الملف:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"أكتب اسم نوع الملف. فعلى سبيل المثال، إذا كنت قد اخترت صورة 'كفئة وكتبت "
-"'خاص' هنا سينشئ نوع الملف وسيكون 'صوره/خاص."
+"اختر أو اكتب الفئة واسم نوع الملف الجديد. على سبيل المثال، 'image' و'custom' "
+"سينشئان نوع الملف 'image/custom'."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "المجموعة:"
+msgstr "المجموعة"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "اسم النوع:"
+msgstr "اسم النوع"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "اسم النوع:"
+msgstr "اسم النوع"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "ابحث عن نوع الملف أو نمط اسم الملف..."
