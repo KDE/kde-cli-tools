@@ -8,13 +8,13 @@
 # Ozan Çağlayan <ozan@pardus.org.tr>, 2010, 2013.
 # Ongun Kanat <ongun.kanat@gmail.com>, 2014.
 # Volkan Gezer <volkangezer@gmail.com>, 2017.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kioclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-01-24 00:44+0000\n"
-"PO-Revision-Date: 2025-07-14 13:13+0300\n"
+"PO-Revision-Date: 2026-12-05 20:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-i18n-doc@kde.org>\n"
 "Language: tr\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -41,7 +41,7 @@ msgid ""
 "Syntax:\n"
 msgstr ""
 "\n"
-"Sözdizim:\n"
+"Söz dizimi:\n"
 
 #: kioclient.cpp:58
 #, kde-format
@@ -329,13 +329,13 @@ msgstr "Komut için argümanlar"
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: Syntax error, not enough arguments\n"
-msgstr "%1: Sözdizim hatası, yeterli argüman yok\n"
+msgstr "%1: Söz dizimi hatası, yeterli argüman yok\n"
 
 #: kioclient.cpp:237
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: Syntax error, too many arguments\n"
-msgstr "%1: Sözdizim hatası, pek çok argüman\n"
+msgstr "%1: Söz dizimi hatası, pek çok argüman\n"
 
 #: kioclient.cpp:465
 #, kde-format
@@ -346,7 +346,7 @@ msgstr "Dosyaların indirileceği hedef"
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: Syntax error, unknown command '%2'\n"
-msgstr "%1: Sözdizim hatası, bilinmeyen komut “%2”\n"
+msgstr "%1: Söz dizimi hatası, bilinmeyen komut “%2”\n"
 
 #: kioclient.cpp:528
 #, kde-format
