@@ -3,30 +3,31 @@
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
 # Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdesu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2006-12-16 21:20+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: kdesu.cpp:92
 #, kde-format
@@ -36,96 +37,94 @@ msgstr "KDE su"
 #: kdesu.cpp:94
 #, kde-format
 msgid "Runs a program with elevated privileges."
-msgstr ""
+msgstr "Dasturni oşirilgan imtiyozlar bilan işga tuşiradi."
 
 #: kdesu.cpp:96
 #, kde-format
 msgid "Copyright (c) 1998-2000 Geert Jansen, Pietro Iglio"
-msgstr ""
+msgstr "Mualliflik huquqi (c) 1998-2000 Geert Jansen, Pietro Iglio"
 
 #: kdesu.cpp:97
 #, kde-format
 msgid "Geert Jansen"
-msgstr ""
+msgstr "Geert Jansen"
 
 #: kdesu.cpp:97
 #, kde-format
 msgid "Maintainer"
-msgstr "Taʼminlovchi"
+msgstr "Taʼminotçi"
 
 #: kdesu.cpp:98
 #, kde-format
 msgid "Pietro Iglio"
-msgstr ""
+msgstr "Pietro Iglio"
 
 #: kdesu.cpp:98
 #, kde-format
 msgid "Original author"
-msgstr "Birinchi muallif"
+msgstr "Asl muallif"
 
 #: kdesu.cpp:107
-#, fuzzy, kde-format
-#| msgid "Specifies the command to run"
+#, kde-format
 msgid "Specifies the command to run as separate arguments"
-msgstr "Bajarish uchun buyruq"
+msgstr "Alohida argumentlar sifatida bajariladigan buyruqni belgilaydi"
 
 #: kdesu.cpp:108
-#, fuzzy, kde-format
-#| msgid "Specifies the command to run"
+#, kde-format
 msgid "Specifies the command to run as one string"
-msgstr "Bajarish uchun buyruq"
+msgstr "Bitta satr sifatida bajariladigan buyruqni belgilaydi"
 
 #: kdesu.cpp:109
 #, kde-format
 msgid "Run command under target uid if <file> is not writable"
 msgstr ""
-"Agar koʻrsatilgan faylga yozish huquqi boʻlmasa, buyruqni koʻrsatilgan uid "
-"bilan ishga tushirish"
+"Agar <file> ga yoziş imkoni bölmasa, buyruqni maqsadli uid ostida işga "
+"tuşiriş"
 
 #: kdesu.cpp:110
 #, kde-format
 msgid "Specifies the target uid"
-msgstr ""
+msgstr "Maqsadli uid ni belgilaydi"
 
 #: kdesu.cpp:111
 #, kde-format
 msgid "Do not keep password"
-msgstr "Maxfiy soʻz eslab qolinmasin"
+msgstr "Parolni saqlamaslik"
 
 #: kdesu.cpp:112
 #, kde-format
 msgid "Stop the daemon (forgets all passwords)"
-msgstr "Demonni toʻxtatish (hamma maxfiy soʻzlar yoʻqoladi)"
+msgstr "Xizmatni töxtatiş (barça parollarni unutadi)"
 
 #: kdesu.cpp:113
 #, kde-format
 msgid "Enable terminal output (no password keeping)"
-msgstr "Chiqishni terminalda koʻrsatish (maxfiy soʻz eslab qolinmaydi)"
+msgstr "Terminal çiqişini yoqiş (parol saqlanmaydi)"
 
 #: kdesu.cpp:115
 #, kde-format
 msgid "Set priority value: 0 <= prio <= 100, 0 is lowest"
-msgstr "Muhimlik darajasini koʻrsatish: 0 <= muh. dar <= 100"
+msgstr "Ustuvorlik qiymatini belgilang: 0 <= prio <= 100, 0 eng past"
 
 #: kdesu.cpp:116
 #, kde-format
 msgid "Use realtime scheduling"
-msgstr ""
+msgstr "Real vaqt rejimidagi rejalaştirişdan foydalaniş"
 
 #: kdesu.cpp:117
 #, kde-format
 msgid "Do not display ignore button"
-msgstr "Eʼtibor berilmasin tugmasini bekitish"
+msgstr "Eʼtiborsiz qoldiriş tugmasini körsatmaslik"
 
 #: kdesu.cpp:118
 #, kde-format
 msgid "Specify icon to use in the password dialog"
-msgstr "Oynada koʻrsatiladigan nishonchani koʻrsatish"
+msgstr "Parol oynasida foydalaniladigan nişonçani körsating"
 
 #: kdesu.cpp:119
 #, kde-format
 msgid "Do not show the command to be run in the dialog"
-msgstr "Bajiriladigan buyruq oynada koʻrsatilmasin"
+msgstr "Bajariladigan buyruqni oynada körsatmaslik"
 
 #: kdesu.cpp:126
 #, kde-format
@@ -133,37 +132,37 @@ msgctxt ""
 "Transient means that the kdesu app will be attached to the app specified by "
 "the winid so that it is like a dialog box rather than some separate program"
 msgid "Makes the dialog transient for an X app specified by winid"
-msgstr ""
+msgstr "Muloqot oynasini winid bilan körsatilgan X ilovasiga boğlaydi"
 
 #: kdesu.cpp:128
 #, kde-format
 msgid "Embed into a window"
-msgstr ""
+msgstr "Oynaga joylaştiriş"
 
 #: kdesu.cpp:155
 #, kde-format
 msgid "Cannot execute command '%1'."
-msgstr ""
+msgstr "'%1' buyruğini bajarib bölmadi."
 
 #: kdesu.cpp:158
 #, kde-format
 msgid "Cannot execute command '%1'. It contains invalid characters."
-msgstr ""
+msgstr "'%1' buyruğini bajarib bölmadi. Unda notöğri belgilar mavjud."
 
 #: kdesu.cpp:232
 #, kde-format
 msgid "Illegal priority: %1"
-msgstr "Muhimlik darajasi xato: %1"
+msgstr "Notöğri ustuvorlik: %1"
 
 #: kdesu.cpp:253
 #, kde-format
 msgid "No command specified."
-msgstr "Hech qanday buyruq koʻrsatilmagan."
+msgstr "Buyruq körsatilmagan."
 
 #: kdesu.cpp:356
 #, kde-format
 msgid "Su returned with an error.\n"
-msgstr "Su dasturi xato bilan tugadi.\n"
+msgstr "Su xatolik bilan qaytdi.\n"
 
 #: kdesu.cpp:384
 #, kde-format
@@ -173,112 +172,87 @@ msgstr "Buyruq:"
 #: kdesu.cpp:393
 #, kde-format
 msgid "realtime: "
-msgstr ""
+msgstr "real vaqt: "
 
 #: kdesu.cpp:397
 #, kde-format
 msgid "Priority:"
-msgstr "Muhimlik darajasi:"
+msgstr "Ustuvorlik:"
 
 #: sudlg.cpp:27
 #, kde-format
 msgid "Run as %1"
-msgstr "%1 sifatida ishga tushirish"
+msgstr "%1 sifatida işga tuşiriş"
 
 #: sudlg.cpp:31
-#, fuzzy, kde-format
+#, kde-format
 msgid "Please enter your password below."
-msgstr "Iltimos maxfiy soʻzingizni kiriting."
+msgstr "Iltimos, quyida parolingizni kiriting."
 
 #: sudlg.cpp:36
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "The action you requested needs <b>root privileges</b>. Please enter "
 "<b>root's</b> password below or click Ignore to continue with your current "
 "privileges."
 msgstr ""
-"Talab qilingan amalni bajarish uchun root'ning imtiyozlari kerak. Iltimos "
-"root'ning maxfiy soʻzini kiriting yoki sizning joriy imtiyozlaringiz bilan "
-"davom etish uchun \"Eʼtibor berilmasin\" tugmasini bosing."
+"Siz söragan amal uçun <b>root imtiyozlari</b> kerak. Iltimos, quyida "
+"<b>root</b> parolini kiriting yoki joriy imtiyozlaringiz bilan davom etiş "
+"uçun Eʼtiborsiz qoldiriş tugmasini bosing."
 
 #: sudlg.cpp:42
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "The action you requested needs <b>root privileges</b>. Please enter "
 "<b>root's</b> password below."
 msgstr ""
-"Talab qilingan amalni bajarish uchun root'ning imtiyozlari kerak. Iltimos "
-"root'ning maxfiy soʻzini kiriting yoki sizning joriy imtiyozlaringiz bilan "
-"davom etish uchun \"Eʼtibor berilmasin\" tugmasini bosing."
+"Siz söragan amal uçun <b>root imtiyozlari</b> kerak. Iltimos, quyida "
+"<b>root</b> parolini kiriting."
 
 #: sudlg.cpp:49
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "The action you requested needs additional privileges. Please enter the "
 "password for <b>%1</b> below or click Ignore to continue with your current "
 "privileges."
 msgstr ""
-"Talab qilingan amalni bajarish qoʻshimcha imtiyozlar kerak. Iltimos "
-"\"%1\"ning maxfiy soʻzini kiriting yoki sizning joriy imtiyozlaringiz bilan "
-"davom etish uchun \"Eʼtibor berilmasin\" tugmasini bosing."
+"Siz söragan amal uçun qöşimça imtiyozlar kerak. Iltimos, quyida <b>%1</b> "
+"uçun parolni kiriting yoki joriy imtiyozlaringiz bilan davom etiş uçun "
+"Eʼtiborsiz qoldiriş tugmasini bosing."
 
 #: sudlg.cpp:56
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "The action you requested needs additional privileges. Please enter the "
 "password for <b>%1</b> below."
 msgstr ""
-"Talab qilingan amalni bajarish qoʻshimcha imtiyozlar kerak. Iltimos "
-"\"%1\"ning maxfiy soʻzini kiriting yoki sizning joriy imtiyozlaringiz bilan "
-"davom etish uchun \"Eʼtibor berilmasin\" tugmasini bosing."
+"Siz söragan amal uçun qöşimça imtiyozlar kerak. Iltimos, quyida <b>%1</b> "
+"uçun parolni kiriting."
 
 #: sudlg.cpp:79
 #, kde-format
 msgid "Conversation with su failed."
-msgstr "Su dasturi bilan aloqa muvaffaqiyatsiz tugadi."
+msgstr "su bilan aloqa muvaffaqiyatsiz tugadi."
 
 #: sudlg.cpp:86
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "The program 'su' could not be found.<br />Ensure your PATH is set correctly."
 msgstr ""
-"'su' dasturi topilmadi.\n"
-"Iltimos 'su' dasturi toʻgʻri oʻtnatilganligini va u oʻrnatilgan direktoriya "
-"sizning $PATH oʻzgaruvchingizga kiritilganligini tekshiring."
+"'su' dasturi topilmadi.<br />PATH töğri sozlanganligiga işonç hosil qiling."
 
 #: sudlg.cpp:97
-#, fuzzy, kde-format
-#| msgid ""
-#| "You are not allowed to use 'su';\n"
-#| "on some systems, you need to be in a special group (often: wheel) to use "
-#| "this program."
+#, kde-format
 msgid ""
 "Permission denied.<br />Possibly incorrect password, please try again.<br /"
 ">On some systems, you need to be in a special group (often: wheel) to use "
 "this program."
 msgstr ""
-"'su' dasturini ishlatish uchun sizga ruxsat yoʻq.\n"
-"Baʼzi bir tizimlarda uni ishlatish uchun foydalanuvchi maxsus guruhda "
-"(odatda wheel) boʻlishi kerak."
+"Ruxsat rad etildi.<br />Ehtimol, parol notöğri, iltimos qayta urinib köring."
+"<br />Baʼzi tizimlarda uşbu dasturdan foydalaniş uçun maxsus guruhda "
+"(köpinça: wheel) bölişingiz kerak."
 
 #: sudlg.cpp:105
 #, kde-format
 msgid "Internal error: illegal return from SuProcess::checkInstall()"
-msgstr "Ichki xato: SuProcess::checkInstall() notoʻgʻri qiymatni qaytardi"
-
-#, fuzzy
-#~ msgid "Ignore"
-#~ msgstr "&Eʼtibor berilmasin"
-
-#~ msgid "&Ignore"
-#~ msgstr "&Eʼtibor berilmasin"
-
-#~ msgid "Command '%1' not found."
-#~ msgstr "\"%1\" buyrugʻi topilmadi."
-
-#, fuzzy
-#~ msgid "Incorrect password, please try again."
-#~ msgstr "Maxfiy soʻz notoʻgʻri. Iltimos yana bir marta urinib koʻring."
-
-#~ msgid "Let command use existing dcopserver"
-#~ msgstr "Mavjud dcopserver xizmatidan foydalanish"
+msgstr "Içki xatolik: SuProcess::checkInstall() dan notöğri qiymat qaytdi"

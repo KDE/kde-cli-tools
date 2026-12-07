@@ -1,0 +1,352 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kioclient\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-24 00:44+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kioclient.cpp:56
+#, kde-format
+msgid ""
+"\n"
+"Syntax:\n"
+msgstr ""
+"\n"
+"Sintaksis:\n"
+
+#: kioclient.cpp:58
+#, kde-format
+msgctxt "The argument is the command \"kioclient openProperties\""
+msgid ""
+"  %1 'url'\n"
+"            # Opens a properties dialog of 'url'\n"
+"\n"
+msgstr ""
+"  %1 'url'\n"
+"            # 'url' ning xususiyatlar oynasini oçadi\n"
+"\n"
+
+#: kioclient.cpp:65
+#, kde-format
+msgctxt "The argument is the command \"kioclient exec\""
+msgid ""
+"  %1 'url' ['mimetype']\n"
+"            # Tries to open the document pointed to by 'url', in the "
+"application\n"
+"            # associated with it in KDE. You may omit 'mimetype'.\n"
+"            # In that case the mimetype is determined automatically.\n"
+"            # 'url' can be the URL of a document, a *.desktop file,\n"
+"            # or an executable.\n"
+msgstr ""
+"  %1 'url' ['mimetype']\n"
+"            # 'url' körsatgan hujjatni KDE'da unga boğlangan ilovada\n"
+"            # oçişga harakat qiladi. 'mimetype' ni körsatmaslik mumkin.\n"
+"            # Bunday holda mimetype avtomatik aniqlanadi.\n"
+"            # 'url' hujjat URL manzili, *.desktop fayli\n"
+"            # yoki bajariluvçi fayl bölişi mumkin.\n"
+
+#: kioclient.cpp:76
+#, kde-format
+msgctxt "The argument is the command \"kioclient move\""
+msgid ""
+"  %1 'src' 'dest'\n"
+"            # Moves the URL 'src' to 'dest'.\n"
+"            #   'src' may be a list of URLs.\n"
+"            #   'dest' may be \"trash:/\" to move the files to the trash.\n"
+"            #   The short version 'kioclient mv' is also available.\n"
+"\n"
+msgstr ""
+"  %1 'src' 'dest'\n"
+"            # 'src' URL manzilini 'dest' ga köçiradi.\n"
+"            #   'src' URL manzillar röyxati bölişi mumkin.\n"
+"            #   Fayllarni çiqindi qutisiga taşlaş uçun 'dest' \"trash:/\" "
+"bölişi mumkin.\n"
+"            #   Qisqa 'kioclient mv' versiyasi ham mavjud.\n"
+"\n"
+
+#: kioclient.cpp:86
+#, kde-format
+msgctxt "The argument is the command \"kioclient download\""
+msgid ""
+"  %1 ['src']\n"
+"            # Copies the URL 'src' to a user-specified location.\n"
+"            #   'src' may be a list of URLs, if not present then\n"
+"            #   a URL will be requested.\n"
+"\n"
+msgstr ""
+"  %1 ['src']\n"
+"            # 'src' URL manzilini foydalanuvçi körsatgan joyga nusxalaydi.\n"
+"            #   'src' URL manzillar röyxati bölişi mumkin, agar "
+"körsatilmasa,\n"
+"            #   URL manzili söraladi.\n"
+"\n"
+
+#: kioclient.cpp:95
+#, kde-format
+msgctxt "The argument is the command \"kioclient copy\""
+msgid ""
+"  %1 'src' 'dest'\n"
+"            # Copies the URL 'src' to 'dest'.\n"
+"            #   'src' may be a list of URLs.\n"
+"            #   The short version 'kioclient cp' is also available.\n"
+"\n"
+msgstr ""
+"  %1 'src' 'dest'\n"
+"            # 'src' URL manzilini 'dest' ga nusxalaydi.\n"
+"            #   'src' URL manzillar röyxati bölişi mumkin.\n"
+"            #   Qisqa 'kioclient cp' versiyasi ham mavjud.\n"
+"\n"
+
+#: kioclient.cpp:104
+#, kde-format
+msgctxt "The argument is the command \"kioclient cat\""
+msgid ""
+"  %1 'url'\n"
+"            # Prints the contents of the file 'url' to the standard output\n"
+"\n"
+msgstr ""
+"  %1 'url'\n"
+"            # 'url' faylining tarkibini standart çiqişga çiqaradi\n"
+"\n"
+
+#: kioclient.cpp:111
+#, kde-format
+msgctxt "The argument is the command \"kioclient ls\""
+msgid ""
+"  %1 'url'\n"
+"            # Lists the contents of the directory 'url' to stdout\n"
+"\n"
+msgstr ""
+"  %1 'url'\n"
+"            # 'url' jildining tarkibini standart çiqişga röyxatlaydi\n"
+"\n"
+
+#: kioclient.cpp:118
+#, kde-format
+msgctxt "The argument is the command \"kioclient remove\""
+msgid ""
+"  %1 'url'\n"
+"            # Removes the URL\n"
+"            #   'url' may be a list of URLs.\n"
+"            #   The short version 'kioclient rm' is also available.\n"
+"\n"
+msgstr ""
+"  %1 'url'\n"
+"            # URL manzilini öçiradi\n"
+"            #   'url' URL manzillar röyxati bölişi mumkin.\n"
+"            #   Qisqa 'kioclient rm' versiyasi ham mavjud.\n"
+"\n"
+
+#: kioclient.cpp:127
+#, kde-format
+msgctxt "The argument is the command \"kioclient mkdir\""
+msgid ""
+"  %1 'url'\n"
+"            # Creates a directory at 'url'\n"
+msgstr ""
+"  %1 'url'\n"
+"            # 'url' manzilida jild yaratadi\n"
+
+#: kioclient.cpp:134
+#, kde-format
+msgctxt "The argument is the command \"kioclient stat\""
+msgid ""
+"  %1 'url'\n"
+"            # Shows all of the available information for 'url'\n"
+"\n"
+msgstr ""
+"  %1 'url'\n"
+"            # 'url' uçun barça mavjud maʼlumotlarni körsatadi\n"
+"\n"
+
+#: kioclient.cpp:141
+#, kde-format
+msgctxt "The argument is the command \"kioclient appmenu\""
+msgid ""
+"  %1\n"
+"            # Opens a basic application launcher\n"
+"\n"
+msgstr ""
+"  %1\n"
+"            # Oddiy ilova işga tuşirgiçini oçadi\n"
+"\n"
+
+#: kioclient.cpp:147
+#, kde-format
+msgid "*** Examples:\n"
+msgstr "*** Misollar:\n"
+
+#: kioclient.cpp:148
+#, kde-format
+msgid ""
+"  kioclient exec file:/home/weis/data/test.html\n"
+"             // Opens the file with the default application associated\n"
+"             // with this MimeType\n"
+"\n"
+msgstr ""
+"  kioclient exec file:/home/weis/data/test.html\n"
+"             // Faylni uşbu MimeType bilan boğlangan sukut böyiça ilova\n"
+"             // yordamida oçadi\n"
+"\n"
+
+#: kioclient.cpp:153
+#, kde-format
+msgid ""
+"  kioclient exec ftp://localhost/\n"
+"             // Opens URL with the default handler for ftp:// scheme\n"
+"\n"
+msgstr ""
+"  kioclient exec ftp://localhost/\n"
+"             // URL manzilini ftp:// sxemasi uçun sukut böyiça dastur bilan "
+"oçadi\n"
+"\n"
+
+#: kioclient.cpp:157
+#, kde-format
+msgid ""
+"  kioclient exec file:/root/Desktop/emacs.desktop\n"
+"             // Starts emacs\n"
+"\n"
+msgstr ""
+"  kioclient exec file:/root/Desktop/emacs.desktop\n"
+"             // emacs dasturini işga tuşiradi\n"
+"\n"
+
+#: kioclient.cpp:161
+#, kde-format
+msgid ""
+"  kioclient exec .\n"
+"             // Opens the current directory in the default\n"
+"             // file manager. Very convenient.\n"
+"\n"
+msgstr ""
+"  kioclient exec .\n"
+"             // Joriy jildni sukut böyiça fayl boşqaruvçisida\n"
+"             // oçadi. Juda qulay.\n"
+"\n"
+
+#: kioclient.cpp:179
+#, kde-format
+msgid "KIO Client"
+msgstr "KIO mijoz"
+
+#: kioclient.cpp:180
+#, kde-format
+msgid "Command-line tool for network-transparent operations"
+msgstr "Tarmoqqa şaffof amallar uçun buyruq satri vositasi"
+
+#: kioclient.cpp:188
+#, kde-format
+msgid "Use message boxes and other native notifications"
+msgstr "Xabar oynalari va boşqa mahalliy bildirişnomalardan foydalaniş"
+
+#: kioclient.cpp:191
+#, kde-format
+msgid ""
+"Non-interactive use: no message boxes. If you don't want a graphical "
+"connection, use --platform offscreen"
+msgstr ""
+"Interaktiv bölmagan foydalaniş: xabar oynalarisiz. Agar grafik ulaniş kerak "
+"bölmasa, --platform offscreen dan foydalaning"
+
+#: kioclient.cpp:195
+#, kde-format
+msgid "Overwrite destination if it exists (for copy and move)"
+msgstr "Agar manzil mavjud bölsa, ustidan yoziş (nusxalaş va köçiriş uçun)"
+
+#: kioclient.cpp:199
+#, kde-format
+msgid "file or URL"
+msgstr "fayl yoki URL"
+
+#: kioclient.cpp:199 kioclient.cpp:201 kioclient.cpp:204 kioclient.cpp:209
+#, kde-format
+msgid "urls..."
+msgstr "url lar..."
+
+#: kioclient.cpp:201 kioclient.cpp:204
+#, kde-format
+msgid "Source URL or URLs"
+msgstr "Manba URL yoki URL lar"
+
+#: kioclient.cpp:202 kioclient.cpp:205
+#, kde-format
+msgid "Destination URL"
+msgstr "Manzil URL"
+
+#: kioclient.cpp:202 kioclient.cpp:205
+#, kde-format
+msgid "url"
+msgstr "url"
+
+#: kioclient.cpp:207
+#, kde-format
+msgid "Show available commands"
+msgstr "Mavjud buyruqlarni körsatiş"
+
+#: kioclient.cpp:208
+#, kde-format
+msgid "Command (see --commands)"
+msgstr "Buyruq (--commands ga qarang)"
+
+#: kioclient.cpp:208
+#, kde-format
+msgid "command"
+msgstr "command"
+
+#: kioclient.cpp:209
+#, kde-format
+msgid "Arguments for command"
+msgstr "Buyruq uçun argumentlar"
+
+#: kioclient.cpp:233
+#, kde-format
+msgctxt "@info:shell"
+msgid "%1: Syntax error, not enough arguments\n"
+msgstr "%1: Sintaksis xatoligi, argumentlar yetarli emas\n"
+
+#: kioclient.cpp:237
+#, kde-format
+msgctxt "@info:shell"
+msgid "%1: Syntax error, too many arguments\n"
+msgstr "%1: Sintaksis xatoligi, argumentlar juda köp\n"
+
+#: kioclient.cpp:465
+#, kde-format
+msgid "Destination where to download the files"
+msgstr "Fayllarni yuklab oliş manzili"
+
+#: kioclient.cpp:512
+#, kde-format
+msgctxt "@info:shell"
+msgid "%1: Syntax error, unknown command '%2'\n"
+msgstr "%1: Sintaksis xatoligi, nomaʼlum buyruq '%2'\n"
+
+#: kioclient.cpp:528
+#, kde-format
+msgctxt "@info:shell"
+msgid "%1: %2\n"
+msgstr "%1: %2\n"
