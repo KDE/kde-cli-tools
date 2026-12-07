@@ -8,7 +8,7 @@
 # Niklas Laxström <niklas.laxstrom+kdetrans@gmail.com>, 2007.
 # Teemu Rytilahti <tpr@d5k.net>, 2008.
 # Teemu Rytilahti <teemu.rytilahti@d5k.net>, 2008.
-# Tommi Nieminen <translator@legisign.org>, 2009, 2011, 2018, 2019, 2021, 2023.
+# SPDX-FileCopyrightText: 2009, 2011, 2018, 2019, 2021, 2023, 2026 Tommi Nieminen <translator@legisign.org>
 # Jorma Karvonen <karvonen.jorma@gmail.com>, 2010.
 # Lasse Liehu <lasse.liehu@gmail.com>, 2011, 2012, 2013, 2014.
 #
@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:47+0000\n"
-"PO-Revision-Date: 2023-05-29 21:11+0300\n"
+"PO-Revision-Date: 2026-11-17 21:43+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -27,21 +27,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr ""
-"Kim Enkovaara,Teemu Rytilahti,Tapio Kautto,Ilpo Kantonen,Niklas Laxström,"
-"Tommi Nieminen,Jorma Karvonen"
+"Kim Enkovaara, Teemu Rytilahti, Tapio Kautto, Ilpo Kantonen, Niklas "
+"Laxström, Tommi Nieminen, Jorma Karvonen"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
-"kim.enkovaara@iki.fi,teemu.rytilahti@kde-fi.org,eleknader@phnet.fi,ilpo@iki."
-"fi,niklas.laxstrom+kdetrans@gmail.com,translator@legisign.org,karvonen."
-"jorma@gmail.com"
+"kim.enkovaara@iki.fi, teemu.rytilahti@kde-fi.org, eleknader@phnet.fi, "
+"ilpo@iki.fi, niklas.laxstrom+kdetrans@gmail.com, translator@legisign.org, "
+"karvonen.jorma@gmail.com"
 
 #: filetypedetails.cpp:54
 #, kde-format
@@ -108,7 +109,7 @@ msgstr ""
 #: filetypedetails.cpp:128
 #, kde-format
 msgid "&General"
-msgstr "&Perusasetukset"
+msgstr "P&erusasetukset"
 
 #: filetypedetails.cpp:129
 #, kde-format
@@ -349,7 +350,7 @@ msgid ""
 "service, moving it up in the list."
 msgstr ""
 "Nostaa valitun palvelun ensisijaisuutta\n"
-"siirtämällä sitä ylemmäs luettelossa."
+"siirtämällä sitä luettelossa ylemmäs."
 
 #: kservicelistwidget.cpp:93
 #, kde-format
@@ -365,7 +366,7 @@ msgid ""
 "associated with more than one application."
 msgstr ""
 "Laskee valitun sovelluksen ensisijaisuutta\n"
-"siirtämällä sitä alemmas luettelossa. Huom!\n"
+"siirtämällä sitä luettelossa alemmas. Huom!\n"
 "Tämä vaikuttaa valittuun tiedostotyyppiin vain,\n"
 "jos se on kytketty useampaan sovellukseen."
 
@@ -376,7 +377,7 @@ msgid ""
 "service, moving it down in the list."
 msgstr ""
 "Laskee valitun palvelun ensisijaisuutta\n"
-"siirtämällä sitä alemmäs luettelossa."
+"siirtämällä sitä luettelossa alemmas."
 
 #: kservicelistwidget.cpp:110
 #, kde-format
