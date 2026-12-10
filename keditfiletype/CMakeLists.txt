@@ -23,7 +23,6 @@ target_link_libraries(libfiletypes
     KF6::KIOWidgets # KOpenWithDialog, KBuildSycocaProgressDialog
   PRIVATE
     KF6::ConfigCore
-    KF6::IconThemes
     KF6::IconWidgets
     Qt::DBus
 )
@@ -40,7 +39,6 @@ kcmutils_add_qml_kcm(kcm_filetypes
 target_link_libraries(kcm_filetypes PRIVATE
     libfiletypes
     Qt::Quick
-    KF6::KCMUtils
     KF6::KCMUtilsQuick
     KF6::KIOWidgets
     KF6::Service

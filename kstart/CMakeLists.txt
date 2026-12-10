@@ -4,7 +4,6 @@ target_link_libraries(kstart
     Qt::Gui
     KF6::I18n
     KF6::KIOGui
-    KF6::Service
     KF6::WindowSystem)
 
 if(WITH_X11)
