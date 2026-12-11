@@ -249,9 +249,9 @@ msgid ""
 ">On some systems, you need to be in a special group (often: wheel) to use "
 "this program."
 msgstr ""
-"Pieeja liegta.<br />Iespējams, ievadījāt nepareizu paroli. Mēģiniet vēlreiz."
-"<br />Dažās sistēmās jums ir jābūt noteiktas grupas loceklim (parasti "
-"„wheel“), lai varētu palaist šo programmu."
+"Piekļuve liegta.<br />Iespējams, ievadījāt nepareizu paroli. Mēģiniet "
+"vēlreiz.<br />Dažās sistēmās jums ir jābūt noteiktas grupas loceklim "
+"(parasti „wheel“), lai varētu palaist šo programmu."
 
 #: sudlg.cpp:105
 #, kde-format

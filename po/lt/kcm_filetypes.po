@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: filetypes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-02-26 02:18+0200\n"
+"PO-Revision-Date: 2026-12-11 02:27+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -244,42 +244,32 @@ msgid "None"
 msgstr "Nėra"
 
 #: ui/ApplyToDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply To…"
-msgstr "Taikyti..."
+msgstr "Taikyti…"
 
 #: ui/FileTypeDetails.qml:19
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@title"
 msgid "File Type Details"
-msgstr "Failo tipų redaktorius"
+msgstr "Išsamiau apie failo tipą"
 
 #: ui/FileTypeDetails.qml:24
-#, fuzzy, kde-format
-#| msgid "&Revert"
+#, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr "Su&grąžinti"
+msgstr "Sugrąžinti"
 
 #: ui/FileTypeDetails.qml:24 ui/FileTypeDetails.qml:132
 #: ui/FileTypeDetails.qml:353
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Šalinti"
 
 #: ui/FileTypeDetails.qml:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to revert this file type to its initial system-wide "
-#| "definition, which undoes any changes made to the file type. Note that "
-#| "system-wide file types cannot be deleted. You can however empty their "
-#| "pattern list, to minimize the chances of them being used (but the file "
-#| "type determination from file contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Revert this file type to its initial system-wide definition, which undoes "
@@ -288,21 +278,14 @@ msgid ""
 "chances of them being used (but the file type determination from file "
 "contents can still end up using them)."
 msgstr ""
-"Spustelėkite čia, norėdami sugrąžinti pradinį šio failo tipo sisteminio "
-"masto apibrėžimą. Tai atšauks visus failo tipui atliktus pakeitimus. "
-"Turėkite omenyje, kad sisteminio masto failo tipai negali būti ištrinti. Vis "
-"dėlto, galite išvalyti jų šablonų sąrašą, taip sumažindami tikimybę, kad tie "
-"tipai bus naudojami (tačiau failo tipo nustatymas pagal failo turinį visgi "
-"gali juos panaudoti)."
+"Sugrąžinti pradinį šio failo tipo sisteminio masto apibrėžimą. Tai atšauks "
+"visus failo tipui atliktus pakeitimus. Turėkite omenyje, kad sisteminio "
+"masto failo tipai negali būti ištrinti. Vis dėlto, galite išvalyti jų "
+"šablonų sąrašą, taip sumažindami tikimybę, kad tie tipai bus naudojami "
+"(tačiau failo tipo nustatymas pagal failo turinį visgi gali juos panaudoti)."
 
 #: ui/FileTypeDetails.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click here to delete this file type definition completely. This is only "
-#| "possible for user-defined file types. System-wide file types cannot be "
-#| "deleted. You can however empty their pattern list, to minimize the "
-#| "chances of them being used (but the file type determination from file "
-#| "contents can still end up using them)."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Delete this file type definition completely. This is only possible for user-"
@@ -311,49 +294,44 @@ msgid ""
 "(but the file type determination from file contents can still end up using "
 "them)."
 msgstr ""
-"Spustelėkite čia, norėdami galutinai ištrinti failo tipo apibrėžimą. Tai "
-"galima padaryti tik naudotojo apibrėžtiems failo tipams. Sisteminio masto "
-"failo tipų negalima ištrinti. Vis dėlto, galite išvalyti jų šablonų sąrašą, "
-"taip sumažindami tikimybę, kad tie tipai bus naudojami (tačiau failo tipo "
-"nustatymas pagal failo turinį visgi gali juos panaudoti)."
+"Galutinai ištrinti failo tipo apibrėžimą. Tai galima padaryti tik naudotojo "
+"apibrėžtiems failo tipams. Sisteminio masto failo tipų negalima ištrinti. "
+"Vis dėlto, galite išvalyti jų šablonų sąrašą, taip sumažindami tikimybę, kad "
+"tie tipai bus naudojami (tačiau failo tipo nustatymas pagal failo turinį "
+"visgi gali juos panaudoti)."
 
 #: ui/FileTypeDetails.qml:51
-#, fuzzy, kde-format
-#| msgid "Select a file type by name or by extension"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a file type to edit it"
-msgstr "Pasirinkite failo tipą pagal pavadinimą arba prievardį"
+msgstr "Pasirinkite failo tipą norėdami jį taisyti"
 
 #: ui/FileTypeDetails.qml:61
-#, fuzzy, kde-format
-#| msgid "Description:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Aprašas:"
 
 #: ui/FileTypeDetails.qml:71
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the icon of this file type"
-msgstr "Pridėti šiam failo tipui naują programą."
+msgstr "Keisti šio failo tipo piktogramą"
 
 #: ui/FileTypeDetails.qml:81
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "The '%1' file type"
-msgstr ""
+msgstr "„%1“ failo tipas"
 
 #: ui/FileTypeDetails.qml:82
-#, fuzzy, kde-format
-#| msgid "File Type Editor"
+#, kde-format
 msgctxt "@label"
 msgid "File type description"
-msgstr "Failo tipų redaktorius"
+msgstr "Failo tipo aprašas"
 
 #: ui/FileTypeDetails.qml:89
-#, fuzzy, kde-format
-#| msgid "Filename Patterns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Filename Patterns"
 msgstr "Failo pavadinimo šablonai"
@@ -362,50 +340,46 @@ msgstr "Failo pavadinimo šablonai"
 #, kde-format
 msgctxt "@info no filename patterns for this file type"
 msgid "No patterns"
-msgstr ""
+msgstr "Nėra šablonų"
 
 #: ui/FileTypeDetails.qml:135
-#, fuzzy, kde-format
-#| msgid "Remove the selected filename pattern."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this filename pattern"
-msgstr "Šalinti pasirinktą failo pavadinimo šabloną."
+msgstr "Šalinti šį failo pavadinimo šabloną"
 
 #: ui/FileTypeDetails.qml:150 ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
-msgstr ""
+msgstr "Pridėti…"
 
 #: ui/FileTypeDetails.qml:157
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new pattern for the selected file type"
-msgstr "Pridėti pasirinktam failo tipui naują šabloną."
+msgstr "Pridėti pasirinktam failo tipui naują šabloną"
 
 #: ui/FileTypeDetails.qml:175
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "*.txt"
-msgstr ""
+msgstr "*.txt"
 
 #: ui/FileTypeDetails.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Pattern"
-msgstr ""
+msgstr "Pridėti šabloną"
 
 #: ui/FileTypeDetails.qml:186
-#, fuzzy, kde-format
-#| msgid "Add a new pattern for the selected file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add this pattern to the selected file type"
-msgstr "Pridėti pasirinktam failo tipui naują šabloną."
+msgstr "Pridėti šį šabloną į pasirinktą failo tipą"
 
 #: ui/FileTypeDetails.qml:198
-#, fuzzy, kde-format
-#| msgid "Application Preference Order"
+#, kde-format
 msgctxt "@title:group"
 msgid "Application Preference Order"
 msgstr "Programų pirmenybės tvarka"
@@ -414,98 +388,83 @@ msgstr "Programų pirmenybės tvarka"
 #, kde-format
 msgctxt "@action:button"
 msgid "Reorder"
-msgstr ""
+msgstr "Pertvarkyti"
 
 #: ui/FileTypeDetails.qml:301
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assigns a higher priority to the selected\n"
-#| "application, moving it up in the list. Note:  This\n"
-#| "only affects the selected application if the file type is\n"
-#| "associated with more than one application."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drag to change the priority of this application. Applications further up "
 "take precedence. Note: This only affects the application if the file type is "
 "associated with more than one application."
 msgstr ""
-"Priskiria pasirinktai programai didesnę pirmenybę,\n"
-"pakeliant ją sąraše aukštyn. Turėkite omenyje:\n"
-"Tai darys įtaką pasirinktai programai tik tuo atveju,\n"
-"jei failo tipas susietas su daugiau nei viena programa."
+"Tempkite norėdami keisti šios programos prioritetą. Aukščiau esančios "
+"programos turi didesnę pirmenybę. Pastaba: Tai paveikia programą tik tuo "
+"atveju, jei failo tipas susietas su daugiau nei viena programa."
 
 #: ui/FileTypeDetails.qml:330
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: ui/FileTypeDetails.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
-msgstr ""
+msgstr "Taisyti…"
 
 #: ui/FileTypeDetails.qml:348
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this application"
-msgstr ""
+msgstr "Taisyti šią programą"
 
 #: ui/FileTypeDetails.qml:354
-#, fuzzy, kde-format
-#| msgid "Remove the selected application from the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this application from the preference order"
-msgstr "Pašalinti pasirinktą programą iš sąrašo."
+msgstr "Pašalinti šią programą iš pirmenybės tvarkos"
 
 #: ui/FileTypeDetails.qml:371
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Application…"
-msgstr ""
+msgstr "Pridėti programą…"
 
 #: ui/FileTypeDetails.qml:372
-#, fuzzy, kde-format
-#| msgid "Add a new application for this file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new application for this file type"
-msgstr "Pridėti šiam failo tipui naują programą."
+msgstr "Pridėti šiam failo tipui naują programą"
 
 #: ui/FileTypeDetails.qml:381
-#, fuzzy, kde-format
-#| msgid "Apply To..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply To…"
-msgstr "Taikyti..."
+msgstr "Taikyti…"
 
 #: ui/FileTypeDetails.qml:382
-#, fuzzy, kde-format
-#| msgid "Apply the current preference order to other file types."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Apply the current preference order to other file types"
-msgstr "Taikyti dabartinę pirmenybės tvarką kitiems failo tipams."
+msgstr "Taikyti dabartinę pirmenybės tvarką kitiems failo tipams"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgid "Click here to add a new file type."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Add a new file type"
-msgstr "Spustelėkite čia norėdami pridėti naują failo tipą."
+msgstr "Pridėti naują failo tipą"
 
 #: ui/main.qml:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter a part of a filename pattern, and only file types with a matching "
-#| "file pattern will appear in the list. Alternatively, enter a part of a "
-#| "file type name as it appears in the list."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter a part of a filename pattern, and only file types with a matching file "
 "pattern will appear in the list. Alternatively, enter a part of a file type "
 "name as it appears in the list."
 msgstr ""
-"Įrašykite failo pavadinimo šablono dalį. Sąraše bus parodyti tik tie failų "
+"Įrašykite failo pavadinimo šablono dalį. Sąraše bus parodyti tik tie failo "
 "tipai, kurie atitinka failo šabloną. Priešingu atveju, galite įvesti failo "
 "tipo pavadinimo dalį taip, kaip ji matoma sąraše."
 
@@ -513,56 +472,48 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No matching file types"
-msgstr ""
+msgstr "Nėra atitinkančių failo tipų"
 
 #: ui/NewTypeDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Create New File Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create New File Type"
 msgstr "Sukurti naują failo tipą"
 
 #: ui/NewTypeDialog.qml:44
-#, fuzzy, kde-format
-#| msgid "File type %1"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File type:"
-msgstr "Failo tipas %1"
+msgstr "Failo tipas:"
 
 #: ui/NewTypeDialog.qml:45
-#, fuzzy, kde-format
-#| msgid ""
-#| "Type the name of the file type. For instance, if you selected 'image' as "
-#| "category and you type 'custom' here, the file type 'image/custom' will be "
-#| "created."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Select or type the category and the name of the new file type. For instance, "
 "'image' and 'custom' will create the file type 'image/custom'."
 msgstr ""
-"Įrašykite failo tipo pavadinimą. Pvz., pasirinkus „image“ kaip kategoriją ir "
-"įrašius šiame laukelyje „tinkintas“, sukursite failo tipą „image/tinkintas“."
+"Pasirinkite arba įrašykite naujo failo tipo kategoriją ir pavadinimą. "
+"Pavyzdžiui, pasirinkus „image“ ir „tinkintas“, bus sukurtas failo tipas "
+"„image/tinkintas“."
 
 #: ui/NewTypeDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Group:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Group"
-msgstr "Grupė:"
+msgstr "Grupė"
 
 #: ui/NewTypeDialog.qml:68
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Type name"
-msgstr "Tipo pavadinimas:"
+msgstr "Tipo pavadinimas"
 
 #: ui/NewTypeDialog.qml:69
-#, fuzzy, kde-format
-#| msgid "Type name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Type name"
-msgstr "Tipo pavadinimas:"
+msgstr "Tipo pavadinimas"
 
 #~ msgid "Search for file type or filename pattern..."
 #~ msgstr "Ieškoti failo tipo arba failo pavadinimo šablono..."

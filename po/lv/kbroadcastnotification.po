@@ -80,7 +80,7 @@ msgstr "Paziņojuma noildze"
 #: main.cpp:47
 #, kde-format
 msgid "Keep the notification in the history until the user closes it"
-msgstr "Paturēt paziņojumu vēsturē līdz lietotājs to aizver"
+msgstr "Paturēt paziņojumu vēsturē, līdz lietotājs to aizver"
 
 #: main.cpp:50
 #, kde-format

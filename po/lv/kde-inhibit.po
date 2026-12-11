@@ -21,7 +21,7 @@ msgstr ""
 #: main.cpp:26
 #, kde-format
 msgid "Inhibit various desktop functions whilst a command runs"
-msgstr "Nomākt dažādas darbvirsmas funkcijas, kad ir palaista komanda"
+msgstr "Nomākt dažādas darbvirsmas funkcijas, kamēr darbojas komanda"
 
 #: main.cpp:28
 #, kde-format
@@ -46,7 +46,7 @@ msgstr "Nomākt paziņojumus (netraucēt)"
 #: main.cpp:41
 #, kde-format
 msgid "Command with arguments to run"
-msgstr "Komanda ar palaižamajiem parametriem"
+msgstr "Palaižamā komanda ar parametriem"
 
 #: main.cpp:64 main.cpp:73 main.cpp:89
 #, kde-format

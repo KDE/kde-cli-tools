@@ -59,4 +59,4 @@ msgstr ""
 #: kmimetypefinder.cpp:36
 #, kde-format
 msgid "The filename to test. '-' to read from stdin."
-msgstr "Pārbaudāmās datnes nosaukums. „-“ (defise) lai lasītu no „stdin“."
+msgstr "Pārbaudāmās datnes nosaukums. „-“ (defise), lai lasītu no „stdin“."
