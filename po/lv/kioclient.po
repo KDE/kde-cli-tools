@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Maris Nartiss <maris.kde@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kioclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-01-24 00:44+0000\n"
-"PO-Revision-Date: 2024-10-01 18:50+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -51,7 +52,7 @@ msgid ""
 "\n"
 msgstr ""
 "  %1 'url'\n"
-"            # Atver „url“ īpašību lodziņu\n"
+"            # Atver „url“ īpašību dialoglodziņu\n"
 "\n"
 
 #: kioclient.cpp:65
@@ -67,11 +68,11 @@ msgid ""
 "            # or an executable.\n"
 msgstr ""
 "  %1 'url' ['mimetype']\n"
-"            # Mēģina atvērt dokumentu, uz kuru norāda ar „url“, programmā,\n"
-"            # kas KDE ir ar to saistīta. Varat arī izlaist „mimetype“.\n"
-"            # Tādā gadījumā MIME tipu noteiks automātiski.\n"
-"            # „url“ var būt dokumenta URL, „*.desktop“ datne,\n"
-"            # vai izpilddatne.\n"
+"            # Mēģina atvērt dokumentu, uz kuru norāda „url“, lietotnē,\n"
+"            # kas KDE ir ar to saistīta. Varat izlaist „mimetype“.\n"
+"            # Tādā gadījumā MIME tips tiek noteikts automātiski.\n"
+"            # „url“ var būt dokumenta URL, *.desktop datne\n"
+"            # vai izpildāmā datne.\n"
 
 #: kioclient.cpp:76
 #, kde-format
@@ -104,8 +105,8 @@ msgid ""
 msgstr ""
 "  %1 ['src']\n"
 "            # Kopē URL „src“ uz lietotāja norādītu vietu.\n"
-"            #   „src“ var būt URL saraksts, ja tā nav, tad\n"
-"            #   pieprasīs norādīt URL.\n"
+"            #   „src“ var būt URL saraksts; ja tas nav norādīts,\n"
+"            #   tiks pieprasīts URL.\n"
 "\n"
 
 #: kioclient.cpp:95
@@ -145,7 +146,7 @@ msgid ""
 "\n"
 msgstr ""
 "  %1 'url'\n"
-"            # Uzskaita „url“ direktorija saturu uz „stdout“\n"
+"            # Izvada „url“ direktorijas saturu uz stdout\n"
 "\n"
 
 #: kioclient.cpp:118
@@ -165,20 +166,14 @@ msgstr ""
 "\n"
 
 #: kioclient.cpp:127
-#, fuzzy, kde-format
-#| msgctxt "The argument is the command \"kioclient openProperties\""
-#| msgid ""
-#| "  %1 'url'\n"
-#| "            # Opens a properties dialog of 'url'\n"
-#| "\n"
+#, kde-format
 msgctxt "The argument is the command \"kioclient mkdir\""
 msgid ""
 "  %1 'url'\n"
 "            # Creates a directory at 'url'\n"
 msgstr ""
 "  %1 'url'\n"
-"            # Atver „url“ īpašību lodziņu\n"
-"\n"
+"            # Izveido direktoriju vietā „url“\n"
 
 #: kioclient.cpp:134
 #, kde-format
@@ -201,7 +196,7 @@ msgid ""
 "\n"
 msgstr ""
 "  %1\n"
-"            # Atver pamata programmu palaidēju\n"
+"            # Atver vienkāršu lietotņu palaidēju\n"
 "\n"
 
 #: kioclient.cpp:147
@@ -218,8 +213,8 @@ msgid ""
 "\n"
 msgstr ""
 "  kioclient exec file:/home/weis/data/test.html\n"
-"             // Atver datni ar noklusējuma programmu, kas ir sasaistīta\n"
-"             // ar šo MIME tipu\n"
+"             // Atver datni ar noklusējuma lietotni, kas ir piesaistīta\n"
+"             // šim MIME tipam\n"
 "\n"
 
 #: kioclient.cpp:153
@@ -265,15 +260,12 @@ msgstr "KIO klients"
 #: kioclient.cpp:180
 #, kde-format
 msgid "Command-line tool for network-transparent operations"
-msgstr ""
-"Komandrindas rīks caurspīdīgām (bez nepieciešamības zināt, kā darbojas) "
-"operācijām tīklā"
+msgstr "Komandrindas rīks tīklā caurspīdīgām darbībām"
 
 #: kioclient.cpp:188
 #, kde-format
 msgid "Use message boxes and other native notifications"
-msgstr ""
-"Izmanto ziņojumu laukus un cita veida darbvirsmas standarta paziņojumus"
+msgstr "Izmantot ziņojumu lodziņus un citus vietējos paziņojumus"
 
 #: kioclient.cpp:191
 #, kde-format
@@ -281,8 +273,8 @@ msgid ""
 "Non-interactive use: no message boxes. If you don't want a graphical "
 "connection, use --platform offscreen"
 msgstr ""
-"Neinteraktīvs lietojums: bez ziņojumu laukiem. Ja nevēlaties grafisku "
-"sasrkarni, izmantojiet „--platform offscreen“"
+"Neinteraktīvs lietojums: bez ziņojumu lodziņiem. Ja nevēlaties grafisku "
+"savienojumu, izmantojiet --platform offscreen"
 
 #: kioclient.cpp:195
 #, kde-format
@@ -297,7 +289,7 @@ msgstr "datne vai URL"
 #: kioclient.cpp:199 kioclient.cpp:201 kioclient.cpp:204 kioclient.cpp:209
 #, kde-format
 msgid "urls..."
-msgstr "url adreses..."
+msgstr "URL..."
 
 #: kioclient.cpp:201 kioclient.cpp:204
 #, kde-format
@@ -307,7 +299,7 @@ msgstr "Viens vai vairāki avota URL"
 #: kioclient.cpp:202 kioclient.cpp:205
 #, kde-format
 msgid "Destination URL"
-msgstr "Mērķa URL"
+msgstr "Galamērķa URL"
 
 #: kioclient.cpp:202 kioclient.cpp:205
 #, kde-format
@@ -338,18 +330,18 @@ msgstr "Komandas argumenti"
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: Syntax error, not enough arguments\n"
-msgstr "%1: sintakses kļūda, nepietiek parametru\n"
+msgstr "%1: sintakses kļūda, nepietiek argumentu\n"
 
 #: kioclient.cpp:237
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: Syntax error, too many arguments\n"
-msgstr "%1: sintakses kļūda, par daudz parametru\n"
+msgstr "%1: sintakses kļūda, pārāk daudz argumentu\n"
 
 #: kioclient.cpp:465
 #, kde-format
 msgid "Destination where to download the files"
-msgstr "Datņu lejupielādes galamērķa vieta"
+msgstr "Galamērķis, kur lejupielādēt datnes"
 
 #: kioclient.cpp:512
 #, kde-format
