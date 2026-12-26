@@ -5,21 +5,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kstart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-26 00:47+0000\n"
-"PO-Revision-Date: 2024-10-01 18:56+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -39,7 +40,7 @@ msgstr "KStart"
 #: kstart.cpp:79
 #, kde-format
 msgid "Utility to launch applications"
-msgstr "Utilītprogramma programmu palaišanai"
+msgstr "Utilītprogramma lietotņu palaišanai"
 
 #: kstart.cpp:81
 #, kde-format
@@ -75,7 +76,7 @@ msgstr ""
 #: kstart.cpp:97
 #, kde-format
 msgid "Optional URL to pass to the application when using --application"
-msgstr "Pēc izvēles URL, ko padot programmai, izmantojot „--application“"
+msgstr "Pēc izvēles URL, ko padot lietotnei, izmantojot „--application“"
 
 #: kstart.cpp:109
 #, kde-format
@@ -83,9 +84,6 @@ msgid "No command specified"
 msgstr "Komanda nav norādīta"
 
 #, fuzzy
-#~| msgid ""
-#~| "Alternative to <command>: desktop file to start. D-Bus service will be "
-#~| "printed to stdout"
 #~ msgid ""
 #~ "Alternative to <command>: desktop file path to start. D-Bus service will "
 #~ "be printed to stdout. Deprecated: use --application"

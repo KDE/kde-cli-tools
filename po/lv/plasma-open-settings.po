@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kde-cli-tools package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kde-cli-tools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2024-09-30 21:34+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,7 +32,7 @@ msgstr "toms.trasuns@posteo.net"
 #: main.cpp:30
 #, kde-format
 msgid "App to open Settings app"
-msgstr "Programma iestatījumu programmas atvēršanai"
+msgstr "Lietotne iestatījumu lietotnes atvēršanai"
 
 #: main.cpp:32
 #, kde-format

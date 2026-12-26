@@ -5,21 +5,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdesu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2024-10-01 18:09+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -119,12 +120,12 @@ msgstr "Nerādīt ignorēšanas pogu"
 #: kdesu.cpp:118
 #, kde-format
 msgid "Specify icon to use in the password dialog"
-msgstr "Norādiet paroles lodziņam izmantojamo ikonu"
+msgstr "Norādiet paroles dialoglodziņam izmantojamo ikonu"
 
 #: kdesu.cpp:119
 #, kde-format
 msgid "Do not show the command to be run in the dialog"
-msgstr "Lodziņā nerādīt palaižamo komandu"
+msgstr "Dialoglodziņā nerādīt palaižamo komandu"
 
 #: kdesu.cpp:126
 #, kde-format
@@ -132,7 +133,7 @@ msgctxt ""
 "Transient means that the kdesu app will be attached to the app specified by "
 "the winid so that it is like a dialog box rather than some separate program"
 msgid "Makes the dialog transient for an X app specified by winid"
-msgstr "Padara lodziņu par „winid“ norādītās X programmas pārejošo logu"
+msgstr "Padara dialoglodziņu par „winid“ norādītās X lietotnes pārejošo logu"
 
 #: kdesu.cpp:128
 #, kde-format
@@ -249,9 +250,9 @@ msgid ""
 ">On some systems, you need to be in a special group (often: wheel) to use "
 "this program."
 msgstr ""
-"Piekļuve liegta.<br />Iespējams, ievadījāt nepareizu paroli. Mēģiniet "
-"vēlreiz.<br />Dažās sistēmās jums ir jābūt noteiktas grupas loceklim "
-"(parasti „wheel“), lai varētu palaist šo programmu."
+"Atļauja liegta.<br />Iespējams, ievadījāt nepareizu paroli. Mēģiniet vēlreiz."
+"<br />Dažās sistēmās jums ir jābūt noteiktas grupas loceklim (parasti "
+"„wheel“), lai varētu palaist šo programmu."
 
 #: sudlg.cpp:105
 #, kde-format
